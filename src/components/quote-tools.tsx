@@ -47,7 +47,7 @@ export function HeroQuote() {
   return (
     <div className="relative">
       <div className="relative rounded-[24px] bg-white shadow-[0_40px_80px_-30px_rgb(10_26_58/0.45)] ring-1 ring-black/5">
-        <div className="flex items-center justify-between px-6 pt-5 pb-4">
+        <div className="flex items-start justify-between gap-4 px-6 pt-5 pb-4">
           <p className="flex items-center gap-2 text-sm font-semibold text-ink"><LiveDot /> Indicative customer rate · refreshed live</p>
           <p className="text-xs text-muted tnum">Updated {updated}</p>
         </div>
@@ -58,7 +58,7 @@ export function HeroQuote() {
             <div className="mt-1 flex items-center justify-between gap-3">
               <div className="flex items-baseline gap-1 min-w-0">
                 <span className="font-display text-2xl font-semibold text-ink">₹</span>
-                <input id="hero-send" inputMode="numeric" value={send} onChange={(e) => setSend(fmtIn(parseAmt(e.target.value)))} className="w-full min-w-0 bg-transparent font-display text-[2rem] font-semibold text-ink tnum outline-none" />
+                <input id="hero-send" inputMode="numeric" value={send} onChange={(e) => setSend(fmtIn(parseAmt(e.target.value)))} className="w-full min-w-0 bg-transparent font-display text-[1.6rem] sm:text-[2rem] font-semibold text-ink tnum outline-none" />
               </div>
               <span className="inline-flex items-center gap-2 h-11 px-3 rounded-[10px] bg-white ring-1 ring-rule text-sm font-semibold text-ink shrink-0"><Flag code="in" className="size-6" />INR</span>
             </div>
@@ -79,7 +79,7 @@ export function HeroQuote() {
           <div className="rounded-2xl bg-cobalt-wash p-4">
             <p className="text-xs font-semibold text-cobalt-deep">Recipient gets</p>
             <div className="mt-1 flex items-center justify-between gap-3">
-              <output className="font-display text-[2rem] font-semibold text-ink tnum truncate" aria-live="polite">{num(gets)}</output>
+              <output className="font-display text-[1.6rem] sm:text-[2rem] font-semibold text-ink tnum truncate" aria-live="polite">{num(gets)}</output>
               <CcySelect value={ccy} onChange={setCcy} label="Recipient currency" />
             </div>
           </div>

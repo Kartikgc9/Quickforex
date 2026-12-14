@@ -2,14 +2,14 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import {
   GraduationCap, HeartHandshake, Plane, CreditCard, Banknote, ArrowLeftRight, ShieldCheck, Receipt, FileText, Headset,
-  Send, Umbrella, ArrowUpRight, Zap, Eye, Users, MapPin, MessageCircle, Check, ChevronRight, Briefcase, Handshake,
+  Send, Umbrella, ArrowUpRight, Zap, Eye, Users, MapPin, MessageCircle, Check, ChevronRight, Briefcase, Handshake, ArrowRight, Plus,
 } from "lucide-react";
 import { Aura, RateLine } from "@/components/decor";
-import { HeroGlobe } from "@/components/hero-globe-lazy";
+import { HeroFlow } from "@/components/hero-flow-lazy";
 import { HeroQuote, InstantQuote } from "@/components/quote-tools";
 import { Journeys } from "@/components/journeys";
 import { ForexCardArt } from "@/components/forex-card-art";
-import { Checks, SectionHead, IconTile, LiveDot } from "@/components/ui";
+import { Checks, SectionHead, IconTile, LiveDot, Flag } from "@/components/ui";
 import { branches } from "@/lib/data";
 
 export const metadata: Metadata = {
@@ -65,50 +65,116 @@ const finalLinks = [
   ["Family Maintenance", "/quote?service=send_money&purpose=S1301"], ["Travel Agents · Partner With Us", "/partner"], ["Sell Forex", "/sell-currency"], ["Talk to Support", "/contact"],
 ];
 
+/** Overlapping round flags, after the reference's logo stack. */
+function FlagStack({ codes, more = false, size = "size-11" }: { codes: string[]; more?: boolean; size?: string }) {
+  return (
+    <span className="flex items-center" aria-hidden>
+      {codes.map((c, i) => (
+        <span key={c} className="-mr-2.5 rounded-full bg-white p-[3px] shadow-[0_2px_8px_rgb(10_26_58/0.12)] ring-1 ring-rule-2" style={{ zIndex: codes.length - i }}>
+          <Flag code={c} className={size} />
+        </span>
+      ))}
+      {more && <span className={`grid place-items-center ${size} rounded-full bg-paper-2 text-muted ring-1 ring-rule-2 ml-0.5`}><Plus className="size-4" /></span>}
+    </span>
+  );
+}
+
+/** Source -> arrow -> destinations row. */
+function FlowRow({ from, to, more = false }: { from: string[]; to: string[]; more?: boolean }) {
+  return (
+    <span className="flex flex-wrap items-center gap-3" aria-hidden>
+      <FlagStack codes={from} size="size-9" more={more && from.length > 1} />
+      <ArrowRight className="size-6 text-ink ml-2" strokeWidth={1.5} />
+      <FlagStack codes={to} size="size-9" more={more && to.length > 1} />
+    </span>
+  );
+}
+
 export default function Home() {
   return (
     <>
-      {/* ───────────── Hero ───────────── */}
-      <section className="hero-blue on-ink relative isolate overflow-hidden text-white/75">
-        <HeroGlobe className="pointer-events-none absolute -z-10 inset-x-0 top-0 h-[560px] opacity-75 sm:h-[640px] lg:opacity-100 lg:left-[36%] lg:-right-[10%] lg:h-[780px]" />
-        <div className="pointer-events-none absolute -z-10 inset-0 hidden lg:block bg-[linear-gradient(90deg,#041233_0%,rgb(4_18_51/0.85)_34%,transparent_62%)]" aria-hidden />
-        <div className="pointer-events-none absolute -z-10 inset-x-0 top-0 h-[560px] lg:hidden bg-[linear-gradient(180deg,rgb(4_18_51/0.35),rgb(4_18_51/0.55)_45%,#041233_96%)]" aria-hidden />
-
-        <div className="wrap relative pt-14 pb-12 md:pt-20 lg:min-h-[600px] lg:pt-24 lg:pb-16">
-          <p className="inline-flex max-w-full items-center gap-2.5 rounded-[12px] border border-white/20 bg-white/10 py-1 pl-1 pr-3 text-[0.85rem] text-white/90 backdrop-blur-md shadow-[inset_0_1px_0_rgb(255_255_255/0.2)]">
-            <span className="inline-flex items-center gap-1.5 rounded-[8px] bg-white px-2 py-0.5 text-xs font-medium text-cobalt"><LiveDot />Live</span>
-            <span className="leading-snug">Foreign Exchange · Clear Quotes · Guided Support</span>
-          </p>
-          <h1 className="t-display mt-8 max-w-[14ch] text-white">Forex, Travel Cards &amp; Global Remittances Made Simple</h1>
-          <p className="lede mt-6 !text-white/70 max-w-[48ch]">Request a customer quote for foreign exchange and outward remittance. Eligibility, availability, pricing and timing are confirmed before booking.</p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Link href="/start" className="btn btn-light">Send Money Abroad</Link>
-            <Link href="#rates" className="btn btn-outline-light">Check Rates</Link>
-          </div>
-        </div>
-
-        <div className="wrap relative pb-16 md:pb-24">
-          <p className="mb-4 flex items-center gap-2 text-sm font-medium text-white/80"><LiveDot /> Live Rates</p>
-          <div className="rounded-[24px] border border-white/15 bg-white/[0.06] p-2 shadow-[0_40px_120px_-40px_rgb(31_94_255/0.7)] backdrop-blur-xl">
-            <div className="grid gap-2 lg:grid-cols-[1fr_460px]">
-              <div className="rounded-[18px] bg-white/[0.05] ring-1 ring-inset ring-white/10 p-5 md:p-7 flex flex-col">
-                <ul className="grid sm:grid-cols-2 sm:auto-rows-fr gap-2 h-full">
-                  {heroLinks.map(({ icon: Icon, t, d, h }) => (
-                    <li key={t}>
-                      <Link href={h} className="group flex items-center gap-3 h-full rounded-[14px] bg-white/[0.05] ring-1 ring-inset ring-white/10 hover:bg-white/[0.1] hover:ring-white/25 px-4 py-4 transition">
-                        <span className="grid place-items-center size-9 shrink-0 rounded-[10px] bg-[linear-gradient(180deg,#5b8cff,#1f5eff)] text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.35)]"><Icon className="size-[18px]" aria-hidden /></span>
-                        <span className="min-w-0">
-                          <span className="flex items-center gap-1 font-medium text-white text-[0.95rem]">{t}<ArrowUpRight className="size-3.5 opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition" aria-hidden /></span>
-                          <span className="block text-[0.8rem] text-white/60 leading-snug mt-0.5">{d}</span>
-                        </span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
+      {/* ───────────── Hero: sticky headline, cards stack over it on scroll ───────────── */}
+      <section className="relative pt-12 pb-16 md:pt-16 md:pb-24" aria-labelledby="hero-title">
+        <div className="wrap flex flex-col gap-6 lg:gap-8">
+          <header className="relative z-0 grid gap-8 lg:grid-cols-[1.25fr_1fr] lg:gap-12 pb-4">
+            <h1 id="hero-title" className="font-display font-medium text-ink tracking-[-0.045em] leading-[0.98] text-[clamp(2.75rem,6.4vw,6rem)] max-w-[12ch]">
+              Forex, Travel Cards &amp; Global Remittances Made Simple
+            </h1>
+            <div className="lg:pt-6 flex flex-col items-start gap-5">
+              <FlagStack codes={["us", "eu", "gb", "ae", "ca", "au"]} more />
+              <p className="max-w-[46ch] leading-relaxed text-body">
+                <strong className="font-semibold text-ink">Foreign Exchange · Clear Quotes · Guided Support</strong>
+                <br />
+                Request a customer quote for foreign exchange and outward remittance. Eligibility, availability, pricing and timing are confirmed before booking.
+              </p>
+              <div className="flex flex-wrap gap-3">
+                <Link href="/start" className="btn btn-primary h-12 px-6 !rounded-full">Send Money Abroad <ArrowRight className="size-4" aria-hidden /></Link>
+                <Link href="#rates" className="btn btn-ghost h-12 px-6 !rounded-full">Check Rates</Link>
               </div>
-              <div className="p-1 sm:p-3"><HeroQuote /></div>
             </div>
-          </div>
+          </header>
+
+          {/* Card 1 — INR flowing out to the world, rendered live in three.js */}
+          <article className="stack-sticky [--stack-top:96px] z-10 grid gap-6 rounded-[24px] bg-paper-2 p-3 sm:p-8 lg:grid-cols-[0.8fr_1.2fr] lg:p-8 lg:pl-12 ring-1 ring-rule-2">
+            <div className="flex flex-col justify-between gap-8 px-2 pt-3 sm:p-0 lg:py-4 lg:pr-6">
+              <FlowRow from={["in"]} to={["us", "eu", "gb", "ae", "ca"]} />
+              <div>
+                <h2 className="font-display text-[clamp(2rem,3.4vw,2.75rem)] leading-[1.08] tracking-[-0.03em] font-medium text-ink max-w-[13ch]">Send Money Abroad</h2>
+                <p className="mt-4 max-w-[40ch] leading-relaxed text-body">Wire money abroad under LRS · settlement depends on documents, cleared funds and destination cut-offs.</p>
+                <div className="mt-6 flex flex-wrap gap-3">
+                  <Link href="/send-money" className="btn btn-ink btn-sm !rounded-full">Start a Transfer <ArrowRight className="size-4" aria-hidden /></Link>
+                  <Link href="/student-forex" className="btn btn-ghost btn-sm !rounded-full">For Students</Link>
+                </div>
+              </div>
+            </div>
+            <div className="relative overflow-hidden rounded-[18px] h-[300px] sm:h-[380px] lg:h-[460px] bg-[radial-gradient(70%_80%_at_20%_50%,#3a74ff_0%,transparent_70%),linear-gradient(135deg,#0b2f9e_0%,#1f5eff_55%,#5b8cff_100%)]">
+              <div className="absolute inset-0 dotgrid opacity-40 [mask-image:radial-gradient(80%_80%_at_50%_50%,#000,transparent)]" aria-hidden />
+              <HeroFlow className="absolute inset-0" />
+              <p className="absolute left-4 bottom-4 flex items-center gap-2 rounded-full bg-white/15 px-3 py-1.5 text-xs font-medium text-white backdrop-blur-md ring-1 ring-white/25"><LiveDot /> Live Rates</p>
+            </div>
+          </article>
+
+          {/* Card 2 — the live quote */}
+          <article className="stack-sticky [--stack-top:112px] z-20 grid gap-6 rounded-[24px] bg-paper-2 p-3 sm:p-8 lg:grid-cols-[0.8fr_1.2fr] lg:p-8 lg:pl-12 ring-1 ring-rule-2">
+            <div className="flex flex-col justify-between gap-8 px-2 pt-3 sm:p-0 lg:py-4 lg:pr-6">
+              <FlowRow from={["us", "eu", "gb", "au"]} to={["in"]} more />
+              <div>
+                <h2 className="font-display text-[clamp(2rem,3.4vw,2.75rem)] leading-[1.08] tracking-[-0.03em] font-medium text-ink max-w-[13ch]">Review a current quote</h2>
+                <p className="mt-4 max-w-[40ch] leading-relaxed text-body">Review your exchange rate, fees and taxes before you lock. No payment is taken at this step.</p>
+              </div>
+            </div>
+            <div className="on-ink relative overflow-hidden rounded-[18px] bg-[linear-gradient(160deg,#041233_0%,#0b2a6e_100%)] p-1 sm:p-8 lg:min-h-[460px] flex items-center justify-center">
+              <div className="pointer-events-none absolute -bottom-1/3 left-1/2 h-2/3 w-3/4 -translate-x-1/2 rounded-full bg-[#1f5eff]/40 blur-[90px]" aria-hidden />
+              <div className="relative w-full max-w-[470px]"><HeroQuote /></div>
+            </div>
+          </article>
+
+          {/* Card 3 — every path, one place */}
+          <article className="stack-sticky [--stack-top:128px] z-30 grid gap-6 rounded-[24px] bg-paper-2 p-3 sm:p-8 lg:grid-cols-[0.8fr_1.2fr] lg:p-8 lg:pl-12 ring-1 ring-rule-2">
+            <div className="flex flex-col justify-between gap-8 px-2 pt-3 sm:p-0 lg:py-4 lg:pr-6">
+              <FlowRow from={["ae", "sg", "gb", "us"]} to={["in"]} more />
+              <div>
+                <h2 className="font-display text-[clamp(2rem,3.4vw,2.75rem)] leading-[1.08] tracking-[-0.03em] font-medium text-ink max-w-[13ch]">Sell Foreign Currency</h2>
+                <p className="mt-4 max-w-[40ch] leading-relaxed text-body">Encash leftover currency notes at transparent rates · FEMA-compliant encashment certificate.</p>
+                <div className="mt-6"><Link href="/sell-currency" className="btn btn-ink btn-sm !rounded-full">Sell Forex <ArrowRight className="size-4" aria-hidden /></Link></div>
+              </div>
+            </div>
+            <div className="rounded-[18px] bg-white ring-1 ring-rule-2 p-3 sm:p-4 lg:min-h-[460px]">
+              <ul className="grid sm:grid-cols-2 sm:auto-rows-fr gap-2 h-full">
+                {heroLinks.map(({ icon: Icon, t, d, h }) => (
+                  <li key={t}>
+                    <Link href={h} className="group flex items-center gap-3 h-full rounded-[14px] bg-paper ring-1 ring-inset ring-rule-2 hover:ring-cobalt/40 hover:bg-white px-4 py-4 transition">
+                      <span className="grid place-items-center size-10 shrink-0 rounded-[12px] bg-[linear-gradient(180deg,#5b8cff,#1f5eff)] text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.35)]"><Icon className="size-[18px]" aria-hidden /></span>
+                      <span className="min-w-0">
+                        <span className="flex items-center gap-1 font-medium text-ink text-[0.95rem]">{t}<ArrowUpRight className="size-3.5 text-cobalt opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition" aria-hidden /></span>
+                        <span className="block text-[0.8rem] text-muted leading-snug mt-0.5">{d}</span>
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </article>
         </div>
       </section>
 

@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@import "flag-icons/css/flag-icons.min.css";
+@import "flag-icons/css/flag-icons.min.css" layer(base);
 
 @theme {
   /* Blue + white palette. Token names kept for continuity ("cobalt" = primary blue). */
@@ -156,4 +156,9 @@
     background-color: var(--color-night);
     background-image: radial-gradient(90% 70% at 100% 110%, rgb(31 94 255 / .45), transparent 65%), radial-gradient(60% 50% at 0% 0%, rgb(91 140 255 / .14), transparent 70%);
   }
+}
+
+/* Hero card stack: pin while scrolling only where a whole card fits in the viewport. */
+@media (min-width: 1024px) and (min-height: 720px) {
+  .stack-sticky { position: sticky; top: var(--stack-top, 96px); }
 }
