@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ChevronRight, Check } from "lucide-react";
 import { clsx } from "clsx";
 
@@ -11,41 +12,12 @@ export function Flag({ code, className }: { code: string; className?: string }) 
   );
 }
 
-/** The mark's glyph: a globe-shaped "Q" whose tail is an outbound arrow. 24x24, white. */
-export function MarkGlyph({ className }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
-      <circle cx="11" cy="11" r="6.6" stroke="currentColor" strokeWidth="2.1" />
-      <ellipse cx="11" cy="11" rx="2.7" ry="6.6" stroke="currentColor" strokeOpacity=".5" strokeWidth="1.2" />
-      <path d="M4.6 11h12.8" stroke="currentColor" strokeOpacity=".5" strokeWidth="1.2" />
-      <path d="M14.6 14.6l5.2 5.2M16 19.9h3.9V16" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-  );
-}
-
-/** iOS-style translucent glass tile carrying the glyph. */
-export function LogoMark({ className }: { className?: string }) {
-  return (
-    <span
-      className={clsx(
-        "relative grid place-items-center overflow-hidden rounded-[30%] text-white backdrop-blur-md",
-        "bg-[linear-gradient(155deg,rgb(120_165_255/0.92)_0%,rgb(31_94_255/0.88)_52%,rgb(16_58_170/0.92)_100%)]",
-        "shadow-[inset_0_1px_0_rgb(255_255_255/0.55),inset_0_-1px_0_rgb(0_0_0/0.12),inset_0_0_0_1px_rgb(255_255_255/0.22),0_6px_16px_-6px_rgb(31_94_255/0.7)]",
-        className ?? "size-10",
-      )}
-      aria-hidden
-    >
-      <span className="absolute inset-x-[8%] top-[4%] h-[46%] rounded-[40%] bg-[linear-gradient(180deg,rgb(255_255_255/0.5),rgb(255_255_255/0))]" />
-      <span className="absolute -bottom-1/3 -right-1/4 size-3/4 rounded-full bg-[#9fc2ff]/40 blur-md" />
-      <MarkGlyph className="relative w-[62%] drop-shadow-[0_1px_1px_rgb(10_26_58/0.35)]" />
-    </span>
-  );
-}
-
 export function Logo({ light = false }: { light?: boolean }) {
   return (
     <Link href="/" className="flex items-center gap-3 shrink-0" aria-label="Quick Forex home">
-      <LogoMark />
+      <span className="grid place-items-center size-10 rounded-[12px] bg-white ring-1 ring-black/[0.06] shadow-[0_1px_2px_rgb(10_26_58/0.06)]">
+        <Image src="/brand/qf-logo-128.webp" alt="" width={34} height={34} priority />
+      </span>
       <span className="leading-none">
         <span className={clsx("block font-display text-[1.15rem] font-bold tracking-[-0.03em]", light ? "text-white" : "text-ink")}>Quick Forex</span>
         <span className={clsx("block mt-1 text-[0.72rem]", light ? "text-white/55" : "text-muted")}>Foreign exchange support</span>

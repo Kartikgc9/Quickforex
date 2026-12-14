@@ -1,4 +1,4 @@
-import { LogoMark } from "./ui";
+import Image from "next/image";
 import { Orbit, Aura } from "./decor";
 
 export function ForexCardArt({ last4 = "4242", label = "Forex Travel Card" }: { last4?: string; label?: string }) {
@@ -9,7 +9,7 @@ export function ForexCardArt({ last4 = "4242", label = "Forex Travel Card" }: { 
       <div className="relative h-full p-6 flex flex-col justify-between">
         <div className="flex items-start justify-between">
           <div className="flex items-center gap-2">
-            <LogoMark className="size-9" />
+            <span className="grid place-items-center size-9 rounded-full bg-white"><Image src="/brand/qf-logo-128.webp" alt="" width={32} height={32} loading="eager" /></span>
             <span className="text-sm font-semibold">{label}</span>
           </div>
           <span className="text-xs text-white/70">Issuer-specific</span>

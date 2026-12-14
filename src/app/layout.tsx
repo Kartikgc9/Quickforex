@@ -18,7 +18,8 @@ export const metadata: Metadata = {
   title: { default: "Quick Forex — Foreign Exchange & Outward Remittance Quotes", template: "%s" },
   description:
     "Foreign exchange and outward remittance quote tools for students, travellers and global payments. Eligibility, authorisation scope and operational readiness are confirmed before booking.",
-  openGraph: { siteName: site.legalName, type: "website", images: ["/brand/qf-mark-512.png"] },
+  icons: { icon: "/brand/qf-logo-128.webp", apple: "/brand/qf-logo-128.webp" },
+  openGraph: { siteName: site.legalName, type: "website", images: ["/brand/qf-logo.png"] },
 };
 
 export const viewport: Viewport = { themeColor: "#f7f9fd", width: "device-width", initialScale: 1, viewportFit: "cover" };
