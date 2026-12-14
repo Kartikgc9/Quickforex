@@ -1,0 +1,1046 @@
+{
+ "privacy": {
+  "kicker": "Legal",
+  "title": "Privacy Policy",
+  "updated": "June 23, 2026",
+  "intro": [
+   {
+    "t": "p",
+    "v": "Quick Forex Limited (\"Quick Forex\", \"we\", \"our\", \"us\") respects your privacy. This Privacy Policy explains how we collect, use, store, and disclose information when you use our website, mobile applications, or services."
+   },
+   {
+    "t": "p",
+    "v": "By using our services, you consent to the practices described in this Policy and agree to comply with the Information Technology Act, 2000, the Digital Personal Data Protection Act, 2023 (DPDP Act), and applicable RBI/FEMA guidelines."
+   }
+  ],
+  "sections": [
+   {
+    "title": "1. Information We Collect",
+    "body": [
+     {
+      "t": "h",
+      "v": "a) Identity & Contact Information"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "Full name, date of birth, gender, nationality",
+       "Mobile number, email address, residential address",
+       "PAN, Aadhaar, passport (for KYC compliance per RBI master directions)"
+      ]
+     },
+     {
+      "t": "h",
+      "v": "b) Transaction Information"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "Forex amount, currency, purpose of remittance, beneficiary details",
+       "Bank account details, payment instrument data (tokenised by gateway)",
+       "Travel itinerary, visa, education-loan documents (where applicable)"
+      ]
+     },
+     {
+      "t": "h",
+      "v": "c) Technical Information"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "IP address, browser type, device identifiers",
+       "Pages viewed, click patterns, session duration",
+       "Cookies, pixel tags, similar tracking technologies"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "2. How We Use Your Information",
+    "body": [
+     {
+      "t": "ul",
+      "v": [
+       "To process forex transactions, remittances, and travel-card services",
+       "To verify identity per RBI KYC/AML requirements",
+       "To communicate transaction status, rate alerts, and service updates",
+       "To prevent fraud, money-laundering, and terrorist financing",
+       "To comply with FEMA, PMLA, IT Act, and other applicable laws",
+       "To improve our website, services, and customer support",
+       "To send promotional communications (you can opt out anytime)"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "3. Sharing of Information",
+    "body": [
+     {
+      "t": "p",
+      "v": "We share your information only with:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "RBI, FIU-IND, Income Tax Department as mandated by law",
+       "Banking partners for fund transfers and remittance settlement",
+       "KYC service providers (CKYC, NSDL e-KYC) for identity verification",
+       "Payment gateways (Razorpay) — payment data is tokenised; we never store card numbers or CVVs",
+       "Communication providers (Amazon Web Services for transactional email and SMS)",
+       "Analytics providers (Google Analytics) — anonymised, IP-truncated",
+       "Law enforcement when legally compelled"
+      ]
+     },
+     {
+      "t": "p",
+      "v": "We do not sell your personal data to third parties."
+     }
+    ]
+   },
+   {
+    "title": "4. Cookies & Tracking",
+    "body": [
+     {
+      "t": "p",
+      "v": "We use first-party and third-party cookies to:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "Maintain login sessions and remember preferences",
+       "Measure traffic and conversion (Google Analytics, PostHog)",
+       "Run remarketing campaigns (Google Ads, Facebook Pixel)"
+      ]
+     },
+     {
+      "t": "p",
+      "v": "You can disable cookies via browser settings; some site features may not work as a result."
+     }
+    ]
+   },
+   {
+    "title": "5. Data Retention",
+    "body": [
+     {
+      "t": "p",
+      "v": "We retain transaction records for 8 years per RBI master directions and PMLA. KYC documents are retained for 5 years post account closure. Marketing data is retained until you opt out or for 24 months of inactivity, whichever is earlier."
+     }
+    ]
+   },
+   {
+    "title": "6. Your Rights (DPDP Act)",
+    "body": [
+     {
+      "t": "ul",
+      "v": [
+       "Access: Request a copy of your personal data",
+       "Correction: Update inaccurate or outdated information",
+       "Erasure: Request deletion (subject to RBI retention obligations)",
+       "Withdrawal of consent: Opt out of marketing at any time",
+       "Grievance redressal: Lodge a complaint with our Data Protection Officer"
+      ]
+     },
+     {
+      "t": "p",
+      "v": "To exercise these rights, email support@quickforex.in."
+     }
+    ]
+   },
+   {
+    "title": "7. Data Security",
+    "body": [
+     {
+      "t": "p",
+      "v": "We implement industry-standard safeguards including:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "TLS 1.3 encryption for data in transit",
+       "At-rest encryption controls are applied as configured and remain subject to current security assurance evidence",
+       "PCI-DSS-compliant payment processing (via PayU or Razorpay)",
+       "Role-based access control with audit logs",
+       "Annual third-party security audits"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "8. Children's Privacy",
+    "body": [
+     {
+      "t": "p",
+      "v": "Our services are not directed at individuals under 18. We do not knowingly collect data from minors. Student remittances are processed in the parent/guardian's name."
+     }
+    ]
+   },
+   {
+    "title": "9. International Data Transfers",
+    "body": [
+     {
+      "t": "p",
+      "v": "Where a service provider processes data outside India, we require equivalent protection through contractual and technical safeguards under the DPDP Act."
+     }
+    ]
+   },
+   {
+    "title": "10. Grievance Officer",
+    "body": [
+     {
+      "t": "p",
+      "v": "Per Section 10 of the DPDP Act, 2023, our Grievance Officer can be reached at: Email: companysecretary@quickforex.in Phone: +91 98916 64241 Response timing follows the applicable approved grievance policy and law."
+     }
+    ]
+   },
+   {
+    "title": "11. Changes to this Policy",
+    "body": [
+     {
+      "t": "p",
+      "v": "We may update this Policy from time to time. Material changes will be notified via email and a prominent banner on the website."
+     }
+    ]
+   }
+  ],
+  "disclosure": null,
+  "metaTitle": "Privacy | Quick Forex Limited",
+  "metaDesc": "Quick Forex · Privacy. Customer rates, fees, GST, conditional TCS and eligibility are confirmed in the quote."
+ },
+ "terms": {
+  "kicker": "Legal",
+  "title": "Terms of Service",
+  "updated": "June 23, 2026",
+  "intro": [
+   {
+    "t": "p",
+    "v": "These Terms of Service (\"Terms\") govern your use of services provided by Quick Forex Limited. Current authorisation scope must be confirmed from the approved Compliance evidence pack; this page does not publish an unverified licence number."
+   },
+   {
+    "t": "p",
+    "v": "By using our services, you agree to these Terms."
+   }
+  ],
+  "sections": [
+   {
+    "title": "1. Eligibility",
+    "body": [
+     {
+      "t": "ul",
+      "v": [
+       "You must be 18 years or older and a resident of India under FEMA",
+       "You must provide accurate identity, address, and PAN details",
+       "You must comply with the RBI's Liberalised Remittance Scheme (LRS) limits and the Foreign Exchange Management Act, 1999 (FEMA)"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "2. Services Offered",
+    "body": [
+     {
+      "t": "ul",
+      "v": [
+       "Sale and purchase of foreign currency notes",
+       "Outward remittances under LRS for permissible purposes",
+       "Issue and reload of multi-currency forex travel cards",
+       "Educational, medical, and family-maintenance remittances",
+       "Corporate forex services (under separate agreement)"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "3. KYC & Documentation",
+    "body": [
+     {
+      "t": "p",
+      "v": "You agree to:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "Submit valid PAN, Aadhaar, passport (where applicable)",
+       "Provide purpose-of-remittance documentation (visa, admission letter, invoice, etc.)",
+       "Complete an A2 Form/LRS declaration before fund release",
+       "Submit any additional documents requested by us or our banking partners under FEMA / RBI guidelines"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "4. Pricing, Rates & Charges",
+    "body": [
+     {
+      "t": "ul",
+      "v": [
+       "Exchange rates are dynamic and update periodically based on interbank pricing",
+       "The rate displayed at lock-time is held for 10 minutes; payment must be initiated within this window",
+       "GST is charged per CGST Rule 32(2)(b) — deemed value method",
+       "TCS is collected per Section 206C(1G) of the Income Tax Act when applicable",
+       "Bank charges (correspondent / SWIFT / nostro) may apply — disclosed before transaction",
+       "All charges are clearly displayed before you authorise payment"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "5. Transaction Process",
+    "body": [
+     {
+      "t": "ul",
+      "v": [
+       "Lock the rate by entering required details",
+       "Complete KYC verification",
+       "Pay via supported channels (NEFT/RTGS/IMPS/UPI)",
+       "Funds are released to beneficiary after compliance review (typically 4–24 working hours)"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "6. User Obligations",
+    "body": [
+     {
+      "t": "ul",
+      "v": [
+       "You will not use our services for unlawful, fraudulent, or money-laundering activity",
+       "You will not exceed the LRS annual limit (USD 2,50,000) across all authorised dealers",
+       "You will not provide false information or impersonate another person",
+       "You will not attempt to interfere with or compromise our platform"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "7. Compliance & Reporting",
+    "body": [
+     {
+      "t": "p",
+      "v": "We are required to report transactions to:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "RBI under FEMA reporting requirements",
+       "Income Tax Department for TCS collection (Form 26AS)",
+       "FIU-IND under PMLA for suspicious-transaction reporting"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "8. Limitation of Liability",
+    "body": [
+     {
+      "t": "p",
+      "v": "To the maximum extent permitted by law:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "We are not liable for delays caused by banking partners, regulatory checks, or beneficiary-bank issues",
+       "We are not responsible for incorrect beneficiary details provided by you",
+       "Our total liability for any claim is capped at the transaction-fee component of the disputed transaction (excluding the FX principal)"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "9. Forex Risk Disclosure",
+    "body": [
+     {
+      "t": "p",
+      "v": "Foreign exchange rates fluctuate based on global market conditions. Quick Forex does not guarantee any future rate. Once a rate is locked and payment is initiated, the rate is final. Any losses or gains arising from market movements after lock are borne by the customer."
+     }
+    ]
+   },
+   {
+    "title": "10. Intellectual Property",
+    "body": [
+     {
+      "t": "p",
+      "v": "The website, logos, content, and software are the property of Quick Forex Limited. You may not reproduce, distribute, or create derivative works without prior written consent."
+     }
+    ]
+   },
+   {
+    "title": "11. Suspension & Termination",
+    "body": [
+     {
+      "t": "p",
+      "v": "We may suspend or terminate your account if:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "You breach these Terms or applicable law",
+       "You provide false KYC or transaction information",
+       "Your transactions are flagged for compliance review",
+       "Required by RBI / FIU-IND directive"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "12. Governing Law & Jurisdiction",
+    "body": [
+     {
+      "t": "p",
+      "v": "These Terms are governed by Indian law. All disputes are subject to the exclusive jurisdiction of courts at New Delhi, India."
+     }
+    ]
+   },
+   {
+    "title": "13. Amendments",
+    "body": [
+     {
+      "t": "p",
+      "v": "We may modify these Terms from time to time. Updated Terms will be posted with a revised \"Last updated\" date. Continued use of services after changes constitutes acceptance."
+     }
+    ]
+   }
+  ],
+  "disclosure": null,
+  "metaTitle": "Terms | Quick Forex Limited",
+  "metaDesc": "Quick Forex · Terms. Customer rates, fees, GST, conditional TCS and eligibility are confirmed in the quote."
+ },
+ "refund": {
+  "kicker": "Legal",
+  "title": "Refund & Cancellation Policy",
+  "updated": "June 23, 2026",
+  "intro": [
+   {
+    "t": "p",
+    "v": "This Refund Policy outlines the conditions under which refunds and cancellations are permitted for transactions executed via Quick Forex Limited."
+   }
+  ],
+  "sections": [
+   {
+    "title": "1. Pre-Payment Cancellation",
+    "body": [
+     {
+      "t": "p",
+      "v": "You may cancel a locked rate at any time before initiating payment at no cost. The lock simply expires after 10 minutes if payment is not made."
+     }
+    ]
+   },
+   {
+    "title": "2. Post-Payment / Pre-Execution Cancellation",
+    "body": [
+     {
+      "t": "p",
+      "v": "If you have made payment but the funds have not yet been disbursed to the beneficiary or currency has not been issued:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "You may request a case review by emailing support@quickforex.in with your order ID; eligibility depends on execution state and the approved policy",
+       "Cancellation is at our discretion subject to whether the transaction has entered the banking-partner pipeline",
+       "Refund destination and timing, if approved, depend on provider state and the approved policy",
+       "FX rate adjustment: if the prevailing market rate at cancellation is unfavourable to us, we deduct the rate-difference loss from the refund",
+       "A processing fee of ₹250 (or 0.5% of the transaction, whichever is higher) is charged for accepted cancellations"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "3. Post-Execution — Non-Refundable",
+    "body": [
+     {
+      "t": "p",
+      "v": "Once forex has been:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "Disbursed to the beneficiary (wire transfer / SWIFT)",
+       "Issued as cash currency notes",
+       "Loaded onto a forex travel card"
+      ]
+     },
+     {
+      "t": "p",
+      "v": "The transaction is non-refundable. This is a regulatory requirement under RBI FEMA guidelines."
+     }
+    ]
+   },
+   {
+    "title": "4. Failed Transactions",
+    "body": [
+     {
+      "t": "p",
+      "v": "If a transaction fails due to:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "Beneficiary-bank rejection (incorrect IBAN/SWIFT/account)",
+       "Compliance hold by correspondent bank",
+       "Technical failure on our side"
+      ]
+     },
+     {
+      "t": "p",
+      "v": "Any refund amount, permitted deductions, destination and timing are determined from transaction state, third-party charges and the currently approved policy."
+     }
+    ]
+   },
+   {
+    "title": "5. Cards & Travel Card Refunds",
+    "body": [
+     {
+      "t": "ul",
+      "v": [
+       "Unused balance on a forex card can be encashed at the prevailing buy rate",
+       "Card reissue charges are non-refundable",
+       "Lost / stolen card replacement follows our card-issuer's terms"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "6. KYC Rejection",
+    "body": [
+     {
+      "t": "p",
+      "v": "If a transaction is rejected after payment, refund eligibility, permitted deductions, destination and timing are determined under the approved policy and payment-provider state."
+     }
+    ]
+   },
+   {
+    "title": "7. How to Request a Refund",
+    "body": [
+     {
+      "t": "ul",
+      "v": [
+       "Email support@quickforex.in with your order ID",
+       "Include reason for refund and any supporting documents",
+       "Response timing is confirmed when the request is assigned",
+       "Approved refund timing is supplied after provider-state review"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "8. Disputes",
+    "body": [
+     {
+      "t": "p",
+      "v": "For unresolved refund disputes, escalate to our Grievance Officer at companysecretary@quickforex.in. As a final recourse, you may approach the RBI Banking Ombudsman."
+     }
+    ]
+   }
+  ],
+  "disclosure": "Foreign exchange rates fluctuate continuously. Quick Forex Limited acts as a regulated intermediary and locks rates per market conditions at the time of booking. Cancellations involving FX-rate movements may carry market-loss adjustments per industry practice and RBI guidelines.",
+  "metaTitle": "Refund | Quick Forex Limited",
+  "metaDesc": "Quick Forex · Refund. Customer rates, fees, GST, conditional TCS and eligibility are confirmed in the quote."
+ },
+ "cookie-policy": {
+  "kicker": "Legal",
+  "title": "Cookie Policy",
+  "updated": "June 23, 2026",
+  "intro": [
+   {
+    "t": "p",
+    "v": "This Cookie Policy is published in accordance with Section 6 of the Digital Personal Data Protection Act, 2023 (DPDP) and complements our Privacy Policy. It lists every cookie, pixel and tracking technology operated by or on behalf of Quick Forex Limited so you can give informed, specific consent."
+   }
+  ],
+  "sections": [
+   {
+    "title": "1. What is a cookie?",
+    "body": [
+     {
+      "t": "p",
+      "v": "A cookie is a small text file stored on your device by your browser when you visit a website. It allows the site to remember your actions or preferences across visits. Some cookies are essential for the website to function; others help us measure usage or show relevant advertising."
+     }
+    ]
+   },
+   {
+    "title": "2. Categories we use",
+    "body": [
+     {
+      "t": "h",
+      "v": "a) Strictly necessary (no consent required)"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "qf_session — secure HTTP-only session cookie set after sign-in. Lifetime: 7 days. Purpose: keep you signed in.",
+       "__cf_bm (Cloudflare) — bot management. Lifetime: 30 minutes. Purpose: distinguish humans from bots.",
+       "qf_consent — records your cookie-banner choices. Lifetime: 12 months. Purpose: remembers your consent preference."
+      ]
+     },
+     {
+      "t": "h",
+      "v": "b) Analytics (consent required)"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "_ga, _ga_* (Google Analytics 4 · G-0R6Y3M16JH) — anonymous traffic measurement. Lifetime: 24 months. IP truncated.",
+       "ph_* (PostHog) — funnel analytics, session replay (masked on KYC/payment routes). Lifetime: 12 months.",
+       "__cf_insights (Cloudflare Insights) — page-load performance. Lifetime: session."
+      ]
+     },
+     {
+      "t": "h",
+      "v": "c) Advertising (consent required)"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "_gcl_*, NID, IDE (Google Ads · AW-18122453904) — conversion attribution + remarketing. Lifetime: 90 days.",
+       "fr, _fbp (Meta Pixel) — Facebook/Instagram remarketing. Lifetime: 90 days. Only loaded if a Meta campaign is active."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "3. How to manage your preferences",
+    "body": [
+     {
+      "t": "p",
+      "v": "When you first land on quickforex.in you will see a cookie banner with three buttons — Accept all, Reject non-essential, and Customise. You can change your choice at any time by clearing the qf_consent cookie in your browser, or by emailing support@quickforex.in."
+     },
+     {
+      "t": "p",
+      "v": "Most browsers also let you block or delete cookies from Settings → Privacy. Note that blocking strictly necessary cookies will sign you out and may prevent the website from functioning."
+     }
+    ]
+   },
+   {
+    "title": "4. Cookies set by our payment partner",
+    "body": [
+     {
+      "t": "p",
+      "v": "During checkout we redirect you to PayU Hosted Checkout or Razorpay Standard Checkout. Each provider may set cookies subject to PayU's privacy policy and Razorpay's privacy policy. These cookies are required for fraud prevention and PCI-DSS compliance and cannot be disabled while a payment is in progress."
+     }
+    ]
+   },
+   {
+    "title": "5. Do-Not-Track (DNT)",
+    "body": [
+     {
+      "t": "p",
+      "v": "We honour the browser DNT header. If your browser sends DNT: 1, analytics and advertising cookies are suppressed automatically, regardless of your consent-banner choice."
+     }
+    ]
+   },
+   {
+    "title": "6. Updates to this Policy",
+    "body": [
+     {
+      "t": "p",
+      "v": "We will publish any material change to the cookie inventory on this page and refresh the \"Last updated\" date below. Active users will additionally receive an in-app banner on their next visit."
+     }
+    ]
+   }
+  ],
+  "disclosure": null,
+  "metaTitle": "Cookie Policy | Quick Forex Limited",
+  "metaDesc": "Quick Forex · Cookie Policy. Customer rates, fees, GST, conditional TCS and eligibility are confirmed in the quote."
+ },
+ "data-rights": {
+  "kicker": "DPDP Act 2023",
+  "title": "Your Data Rights",
+  "updated": "June 23, 2026",
+  "intro": [
+   {
+    "t": "p",
+    "v": "Under the Digital Personal Data Protection Act, 2023 (DPDP Act), you (the \"Data Principal\") have the following enforceable rights with respect to the personal data Quick Forex Limited (the \"Data Fiduciary\") holds about you. This page is our explicit notice to you as required under Section 11."
+   }
+  ],
+  "sections": [
+   {
+    "title": "1. Right to information (§11)",
+    "body": [
+     {
+      "t": "p",
+      "v": "You can request a clear, plain-language summary of:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "The personal data we hold about you",
+       "The purposes for which it is processed",
+       "The categories of third parties with whom it is shared",
+       "How long we will retain it",
+       "Whether it is or will be transferred outside India"
+      ]
+     },
+     {
+      "t": "p",
+      "v": "We respond within the period required by applicable law and the currently approved privacy process."
+     }
+    ]
+   },
+   {
+    "title": "2. Right to correction & erasure (§12)",
+    "body": [
+     {
+      "t": "p",
+      "v": "You can ask us to correct inaccurate or outdated personal data, complete incomplete data, or erase data that is no longer necessary. We honour erasure requests subject to legal retention obligations — specifically the 8-year retention mandate for transaction records imposed by RBI Master Direction on Customer Due Diligence and the Prevention of Money Laundering Act, 2002. Where erasure is restricted by law, we will tell you which law applies and when erasure becomes possible."
+     }
+    ]
+   },
+   {
+    "title": "3. Right to grievance redressal (§13)",
+    "body": [
+     {
+      "t": "p",
+      "v": "If you believe we have mishandled your data, your first step is to raise a complaint with our Grievance Officer:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "Name: Company Secretary, Quick Forex Limited",
+       "Email: companysecretary@quickforex.in",
+       "Phone: +91 98916 64241",
+       "Postal address: Flat 110, Arunachal Building, 19 Barakhamba Road, Connaught Place, New Delhi 110001",
+       "Response SLA: 30 days from receipt"
+      ]
+     },
+     {
+      "t": "p",
+      "v": "If the Grievance Officer's response is unsatisfactory, you may escalate to the Data Protection Board of India once it is operationalised by the Government of India."
+     }
+    ]
+   },
+   {
+    "title": "4. Right to nominate (§14)",
+    "body": [
+     {
+      "t": "p",
+      "v": "You may nominate any individual to exercise these rights on your behalf in the event of your death or incapacity. To register a nominee, email our Grievance Officer with a signed nomination letter and a copy of the nominee's PAN."
+     }
+    ]
+   },
+   {
+    "title": "5. Right to withdraw consent (§6(4))",
+    "body": [
+     {
+      "t": "p",
+      "v": "Where processing relies on your consent (e.g., marketing emails, analytics cookies, advertising pixels), you can withdraw it at any time. Withdrawal does not affect the lawfulness of processing prior to withdrawal. Note that consent withdrawal cannot be used to escape RBI-mandated KYC retention or transaction-audit obligations."
+     }
+    ]
+   },
+   {
+    "title": "6. How to exercise your rights",
+    "body": [
+     {
+      "t": "p",
+      "v": "Send a written request to dpo@quickforex.in from the email address registered with your Quick Forex account, or post a signed letter to the Connaught Place address above. We may ask for additional ID-verification (selfie + PAN) for sensitive requests to protect you from impersonation."
+     }
+    ]
+   },
+   {
+    "title": "7. No fee for first request",
+    "body": [
+     {
+      "t": "p",
+      "v": "Your first request in any 12-month period is free. Subsequent requests within the same period may incur a reasonable fee capped at ₹500 per request, charged only to cover administrative cost."
+     }
+    ]
+   },
+   {
+    "title": "8. Children & persons with disability (§9)",
+    "body": [
+     {
+      "t": "p",
+      "v": "We do not knowingly process personal data of individuals below 18 years of age. Student remittances are processed in the parent or guardian's name and bank account. For Data Principals with disability, all rights above may be exercised by a lawful guardian on production of a guardianship certificate."
+     }
+    ]
+   },
+   {
+    "title": "9. Breach notification (§8(6))",
+    "body": [
+     {
+      "t": "p",
+      "v": "In the event of a personal-data breach affecting you, we will notify the Data Protection Board and you, in the manner and within the timeline prescribed by the Board, with details of the breach, its likely consequences, and the remedial measures we have taken."
+     }
+    ]
+   }
+  ],
+  "disclosure": null,
+  "metaTitle": "Data Rights | Quick Forex Limited",
+  "metaDesc": "Quick Forex · Data Rights. Customer rates, fees, GST, conditional TCS and eligibility are confirmed in the quote."
+ },
+ "cancellation-policy": {
+  "kicker": "Legal",
+  "title": "Cancellation Policy",
+  "updated": "June 23, 2026",
+  "intro": [],
+  "sections": [
+   {
+    "title": "1. Introduction",
+    "body": [
+     {
+      "t": "p",
+      "v": "This Cancellation Policy outlines the terms and conditions governing the cancellation of foreign exchange transactions, remittance services, prepaid travel cards, and related services offered by Quick Forex Limited (“Quick Forex”, “Company”, “we”, “our”, or “us”)."
+     },
+     {
+      "t": "p",
+      "v": "Quick Forex Limited is an Authorized Dealer Category-II licensed by the Reserve Bank of India (RBI) and operates in accordance with applicable RBI regulations, FEMA guidelines, and internal compliance requirements."
+     },
+     {
+      "t": "p",
+      "v": "By placing an order or availing any service through Quick Forex, you acknowledge and agree to the terms of this Cancellation Policy."
+     }
+    ]
+   },
+   {
+    "title": "2. Foreign Currency Notes Transactions",
+    "body": [
+     {
+      "t": "h",
+      "v": "2.1 Cancellation Before Processing"
+     },
+     {
+      "t": "p",
+      "v": "Customers may request cancellation of a foreign currency order before the transaction has been processed, invoiced, or funds have been received by Quick Forex."
+     },
+     {
+      "t": "p",
+      "v": "No cancellation charges may be applicable in such cases, subject to management approval."
+     },
+     {
+      "t": "h",
+      "v": "2.2 Cancellation After Processing"
+     },
+     {
+      "t": "p",
+      "v": "Once the foreign exchange transaction has been processed, invoiced, or currency has been allocated for the customer, cancellation shall be subject to:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "Prevailing market exchange rates at the time of cancellation.",
+       "Any exchange rate fluctuation losses incurred by Quick Forex.",
+       "Applicable taxes, duties, and government levies.",
+       "Administrative and processing charges."
+      ]
+     },
+     {
+      "t": "p",
+      "v": "The refund amount may therefore be lower than the original amount paid by the customer."
+     },
+     {
+      "t": "h",
+      "v": "2.3 Cancellation After Currency Delivery"
+     },
+     {
+      "t": "p",
+      "v": "Cancellation after physical fulfilment depends on transaction state, applicable law and the approved policy."
+     },
+     {
+      "t": "p",
+      "v": "Any buyback of foreign currency shall be treated as a separate transaction at prevailing buyback rates."
+     }
+    ]
+   },
+   {
+    "title": "3. Outward Remittance Transactions",
+    "body": [
+     {
+      "t": "h",
+      "v": "3.1 Cancellation Before Remittance Execution"
+     },
+     {
+      "t": "p",
+      "v": "A remittance request may be cancelled before funds are transmitted to the beneficiary bank."
+     },
+     {
+      "t": "p",
+      "v": "Quick Forex reserves the right to deduct:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "Banking charges incurred.",
+       "Compliance verification costs.",
+       "Administrative charges."
+      ]
+     },
+     {
+      "t": "h",
+      "v": "3.2 Cancellation After Remittance Execution"
+     },
+     {
+      "t": "p",
+      "v": "Once funds have been transferred to the beneficiary bank or intermediary bank, cancellation shall be subject to:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "Successful recall of funds from the beneficiary bank.",
+       "Acceptance by intermediary and beneficiary institutions.",
+       "Deduction of correspondent bank charges, wire fees, and other third-party costs."
+      ]
+     },
+     {
+      "t": "p",
+      "v": "Quick Forex cannot guarantee the successful recall of a remittance once executed."
+     },
+     {
+      "t": "p",
+      "v": "Any refund shall be processed only after funds are received back by Quick Forex."
+     }
+    ]
+   },
+   {
+    "title": "4. Prepaid Travel Cards",
+    "body": [
+     {
+      "t": "h",
+      "v": "4.1 Cancellation Before Card Issuance"
+     },
+     {
+      "t": "p",
+      "v": "Customers may request cancellation before card issuance and loading."
+     },
+     {
+      "t": "p",
+      "v": "Applicable processing charges may be deducted."
+     },
+     {
+      "t": "h",
+      "v": "4.2 Cancellation After Card Issuance"
+     },
+     {
+      "t": "p",
+      "v": "Where a travel card has already been issued and/or loaded:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "Card issuance fees are non-refundable.",
+       "Applicable card closure charges may apply.",
+       "Remaining card balance shall be refunded after verification and settlement procedures."
+      ]
+     },
+     {
+      "t": "p",
+      "v": "Refunds shall be processed as per RBI, card network, and issuer guidelines."
+     }
+    ]
+   },
+   {
+    "title": "5. Refund Processing",
+    "body": [
+     {
+      "t": "p",
+      "v": "Approved refunds shall generally be processed through the original payment source used by the customer, subject to regulatory requirements."
+     },
+     {
+      "t": "p",
+      "v": "Estimated refund timelines:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "Domestic bank transfers: timing confirmed after approval and provider-state review.",
+       "Remittance recalls: Subject to beneficiary bank processing timelines.",
+       "Travel-card closures: unavailable while the card programme remains enquiry-only."
+      ]
+     },
+     {
+      "t": "p",
+      "v": "These timelines are indicative and may vary based on banking channels and compliance requirements."
+     }
+    ]
+   },
+   {
+    "title": "6. Compliance and Regulatory Restrictions",
+    "body": [
+     {
+      "t": "p",
+      "v": "Quick Forex reserves the right to refuse cancellation requests where:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "The transaction has already been completed.",
+       "Regulatory restrictions prohibit reversal.",
+       "Fraud, misrepresentation, or suspicious activity is detected.",
+       "Documents submitted by the customer are found to be inaccurate or misleading."
+      ]
+     },
+     {
+      "t": "p",
+      "v": "All transactions remain subject to FEMA, RBI, AML, KYC, and applicable legal requirements."
+     }
+    ]
+   },
+   {
+    "title": "7. Exchange Rate Fluctuation Risk",
+    "body": [
+     {
+      "t": "p",
+      "v": "Foreign exchange markets are subject to continuous fluctuations."
+     },
+     {
+      "t": "p",
+      "v": "Customers acknowledge that:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "Exchange rates applicable at the time of cancellation may differ from rates applicable at the time of booking.",
+       "Any gain or loss arising from exchange rate movement shall be borne by the customer.",
+       "Quick Forex shall not be liable for losses resulting from market fluctuations."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "8. Force Majeure",
+    "body": [
+     {
+      "t": "p",
+      "v": "Quick Forex shall not be liable for delays, inability to process cancellations, or refund delays caused by events beyond its reasonable control, including:"
+     },
+     {
+      "t": "ul",
+      "v": [
+       "Regulatory actions.",
+       "Banking system failures.",
+       "Network outages.",
+       "Natural disasters.",
+       "Government restrictions.",
+       "Acts of war, terrorism, or civil unrest."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "9. Contact Information",
+    "body": [
+     {
+      "t": "p",
+      "v": "For cancellation requests or assistance, customers may contact:"
+     },
+     {
+      "t": "p",
+      "v": "Quick Forex Limited Email: support@quickforex.in Customer Care: +91 98916 64241 Website: www.quickforex.in"
+     },
+     {
+      "t": "p",
+      "v": "All cancellation requests must be submitted through official communication channels and may require identity verification before processing."
+     }
+    ]
+   },
+   {
+    "title": "10. Right to Amend",
+    "body": [
+     {
+      "t": "p",
+      "v": "Quick Forex Limited reserves the right to amend, modify, or update this Cancellation Policy at any time without prior notice, subject to applicable laws and regulatory requirements."
+     }
+    ]
+   }
+  ],
+  "disclosure": "Foreign exchange rates fluctuate continuously. Quick Forex Limited acts as a regulated intermediary, and cancellation requests involving FX-rate movements may carry market-loss adjustments per industry practice and RBI guidelines.",
+  "metaTitle": "Cancellation Policy | Quick Forex Limited",
+  "metaDesc": "Quick Forex · Cancellation Policy. Customer rates, fees, GST, conditional TCS and eligibility are confirmed in the quote."
+ }
+}
