@@ -62,10 +62,10 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
               </dl>
               <p className="mt-6 text-sm text-muted">Popular institutions</p>
               <ul className="mt-3 flex flex-wrap gap-2">
-                {c.unis.map((u) => <li key={u} className="rounded-full bg-paper px-3 py-1.5 text-sm font-medium text-ink ring-1 ring-rule-2">{u}</li>)}
+                {c.unis.map((u) => <li key={u} className="rounded-[10px] bg-paper px-3 py-1.5 text-sm font-medium text-ink ring-1 ring-rule-2">{u}</li>)}
               </ul>
             </div>
-            <div className="rounded-[20px] bg-ink text-white/75 p-7 md:p-8 flex flex-col">
+            <div className="rounded-[20px] ink-card text-white/75 p-7 md:p-8 flex flex-col">
               <p className="text-sm">Live rate today</p>
               <p className="mt-2 font-display text-5xl font-semibold text-white"><RateFigure ccy={c.ccy} /><span className="text-lg font-sans font-normal text-white/60 ml-2">/ {c.ccy}</span></p>
               <p className="mt-3 text-sm text-white/55">Customer rate · fees and taxes confirmed before payment</p>

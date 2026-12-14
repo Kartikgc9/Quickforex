@@ -39,7 +39,7 @@ export default function CorporateForex() {
       </section>
       <section className="section">
         <div className="wrap">
-          <div className="rounded-[24px] bg-ink text-white/75 p-8 md:p-12 grid gap-10 lg:grid-cols-[1fr_1.3fr]">
+          <div className="rounded-[24px] ink-card text-white/75 p-8 md:p-12 grid gap-10 lg:grid-cols-[1fr_1.3fr]">
             <div>
               <h2 className="t-2 text-white">Corporate Advantages</h2>
               <p className="mt-4 leading-relaxed">Partner with Quick Forex for your business forex needs and enjoy exclusive benefits designed for corporate clients.</p>

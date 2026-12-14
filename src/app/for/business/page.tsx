@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { Building, Users, PackageOpen, PlaneTakeoff } from "lucide-react";
 import { Checks } from "@/components/ui";
 import { EnquiryForm } from "@/components/enquiry-form";
-import { GuillocheWaves } from "@/components/guilloche";
+import { Aura } from "@/components/decor";
 import { RateStrip } from "@/components/quote-tools";
 
 export const metadata: Metadata = {
@@ -20,8 +20,8 @@ const tiers = [
 export default function ForBusiness() {
   return (
     <>
-      <section className="on-ink relative overflow-hidden bg-ink text-white/75">
-        <GuillocheWaves className="pointer-events-none absolute inset-0 size-full text-[#4d9bd6]/[0.12]" lines={22} />
+      <section className="on-ink relative overflow-hidden stage text-white/75">
+        <Aura className="pointer-events-none absolute inset-0 size-full" />
         <div className="wrap relative py-16 md:py-24 grid gap-12 lg:grid-cols-[1.3fr_1fr] items-end">
           <div>
             <p className="kicker mb-6">Business forex desk</p>
@@ -60,10 +60,10 @@ export default function ForBusiness() {
           <p className="lede mt-3">The pricing approach depends on the transaction and any agreed business terms.</p>
           <div className="mt-10 grid gap-5 lg:grid-cols-3">
             {tiers.map((t) => (
-              <article key={t.n} className={`rounded-[20px] p-7 flex flex-col ${t.top ? "bg-ink text-white/75" : "bg-paper ring-1 ring-rule-2"}`}>
+              <article key={t.n} className={`rounded-[20px] p-7 flex flex-col ${t.top ? "ink-card text-white/75" : "bg-paper ring-1 ring-rule-2"}`}>
                 <div className="flex items-center justify-between">
                   <h3 className={`t-3 ${t.top ? "text-white" : ""}`}>{t.n}</h3>
-                  {t.top && <span className="rounded-full bg-marigold text-ink text-xs font-bold px-2.5 py-1">Most chosen</span>}
+                  {t.top && <span className="rounded-md bg-cobalt text-white text-xs font-medium px-2 py-0.5">Most chosen</span>}
                 </div>
                 <p className={`text-sm mt-1 ${t.top ? "text-white/60" : "text-muted"}`}>{t.v}</p>
                 <p className={`mt-6 font-display text-4xl font-semibold ${t.top ? "text-white" : "text-ink"}`}>{t.p}</p>

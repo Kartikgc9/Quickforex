@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, Public_Sans } from "next/font/google";
+import { Manrope, Inter } from "next/font/google";
 import "./globals.css";
 import { getRates } from "@/lib/rates";
 import { RatesProvider } from "@/components/rates-provider";
@@ -9,8 +9,8 @@ import { CookieBanner } from "@/components/cookie-banner";
 import { WhatsAppFab } from "@/components/whatsapp-fab";
 import { site } from "@/lib/site";
 
-const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-bricolage", axes: ["opsz", "wdth"], display: "swap" });
-const sans = Public_Sans({ subsets: ["latin"], variable: "--font-public", display: "swap" });
+const display = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });
+const sans = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: { siteName: site.legalName, type: "website", images: ["/brand/qf-logo.png"] },
 };
 
-export const viewport: Viewport = { themeColor: "#0b1f33", width: "device-width", initialScale: 1, viewportFit: "cover" };
+export const viewport: Viewport = { themeColor: "#fafaf9", width: "device-width", initialScale: 1, viewportFit: "cover" };
 
 const jsonLd = {
   "@context": "https://schema.org",

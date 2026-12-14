@@ -48,7 +48,7 @@ export default function LrsGuide() {
                 ))}
               </dl>
             </section>
-            <section id="tcs" className="mt-16 rounded-[20px] bg-ink text-white/75 p-7 md:p-9">
+            <section id="tcs" className="mt-16 rounded-[20px] ink-card text-white/75 p-7 md:p-9">
               <h2 className="t-2 text-white">TCS in one minute</h2>
               <p className="mt-4 leading-[1.8]">Tax Collected at Source applies to LRS remittances above the prevailing aggregate threshold per financial year. Education via loan attracts a concessional rate; other purposes attract higher slabs, as per current Income-tax rules. TCS is not a fee — it appears in your Form 26AS and adjusts against your tax liability. Our <Link href="/tcs-calculator" className="text-white underline underline-offset-4">TCS &amp; GST calculator</Link> shows the exact figure before you commit, and every Quick Forex quote itemises rate, GST and TCS separately.</p>
             </section>

@@ -1,10 +1,10 @@
 import Link from "next/link";
-import { GuillocheRosette } from "@/components/guilloche";
+import { Orbit } from "@/components/decor";
 
 export default function NotFound() {
   return (
     <section className="relative overflow-hidden py-24 md:py-32">
-      <GuillocheRosette className="pointer-events-none absolute -right-32 top-1/2 -translate-y-1/2 w-[520px] text-cobalt/15" />
+      <Orbit className="pointer-events-none absolute -right-32 top-1/2 -translate-y-1/2 w-[520px]" />
       <div className="wrap relative">
         <p className="kicker mb-5">Page not found</p>
         <h1 className="t-display max-w-[14ch]">This page isn’t on our rate board.</h1>

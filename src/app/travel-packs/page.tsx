@@ -25,7 +25,7 @@ export default function TravelPacks() {
               <h2 className="t-2 mt-1">{p.name}</h2>
               <p className="mt-3 leading-relaxed">Plan a{p.short === "USA" ? " USA" : p.short === "UAE" ? " UAE" : ` ${p.short}`} currency, card and insurance enquiry in one place.</p>
               <div className="mt-6 flex items-center justify-between">
-                <ul className="flex gap-1.5">{p.ccys.map((c) => <li key={c} className="rounded-full bg-paper px-2.5 py-1 text-xs font-semibold text-ink ring-1 ring-rule-2">{c}</li>)}</ul>
+                <ul className="flex gap-1.5">{p.ccys.map((c) => <li key={c} className="rounded-[10px] bg-paper px-2.5 py-1 text-xs font-semibold text-ink ring-1 ring-rule-2">{c}</li>)}</ul>
                 <span className="link text-sm">Explore</span>
               </div>
             </Link>

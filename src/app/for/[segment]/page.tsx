@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { EnquiryForm } from "@/components/enquiry-form";
-import { GuillocheWaves } from "@/components/guilloche";
+import { Aura } from "@/components/decor";
 
 const segments = {
   ota: {
@@ -51,8 +51,8 @@ export default async function Segment({ params }: { params: Promise<{ segment: s
   if (!s) notFound();
   return (
     <>
-      <section className="on-ink relative overflow-hidden bg-ink text-white/75">
-        <GuillocheWaves className="pointer-events-none absolute inset-0 size-full text-[#4d9bd6]/[0.12]" lines={22} />
+      <section className="on-ink relative overflow-hidden stage text-white/75">
+        <Aura className="pointer-events-none absolute inset-0 size-full" />
         <div className="wrap relative py-16 md:py-24">
           <p className="kicker mb-6">{s.kicker}</p>
           <h1 className="t-1 text-white max-w-[22ch]">{s.title}</h1>

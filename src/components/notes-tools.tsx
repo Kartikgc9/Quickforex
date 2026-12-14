@@ -12,9 +12,9 @@ export function DeliveryToggle() {
   const [mode, setMode] = useState<"delivery" | "pickup">("delivery");
   return (
     <div>
-      <div role="tablist" aria-label="Handover method" className="inline-flex rounded-full bg-paper-2 p-1">
+      <div role="tablist" aria-label="Handover method" className="inline-flex rounded-[12px] bg-paper-2 p-1">
         {([["delivery", "Doorstep Delivery", Truck], ["pickup", "Branch Pickup", Store]] as const).map(([v, l, Icon]) => (
-          <button key={v} role="tab" aria-selected={mode === v} onClick={() => setMode(v)} className={clsx("inline-flex items-center gap-2 h-10 px-4 rounded-full text-sm font-semibold transition", mode === v ? "bg-ink text-white" : "text-ink hover:bg-white")}>
+          <button key={v} role="tab" aria-selected={mode === v} onClick={() => setMode(v)} className={clsx("inline-flex items-center gap-2 h-10 px-4 rounded-[10px] text-sm font-semibold transition", mode === v ? "bg-ink text-white" : "text-ink hover:bg-white")}>
             <Icon className="size-4" aria-hidden />{l}
           </button>
         ))}
@@ -29,7 +29,7 @@ export function DeliveryToggle() {
             ].map(([Icon, t, d]) => {
               const I = Icon as typeof Clock;
               return (
-                <div key={t as string} className="border-t-2 border-ink pt-5">
+                <div key={t as string} className="border-t border-rule pt-5">
                   <I className="size-5 text-cobalt" aria-hidden />
                   <h4 className="t-3 mt-3">{t as string}</h4>
                   <p className="mt-2 text-[0.95rem] leading-relaxed">{d as string}</p>
@@ -42,7 +42,7 @@ export function DeliveryToggle() {
             <p className="max-w-[62ch] leading-relaxed">Confirm the requested currency, documents, collection branch and opening hours before visiting one of the published locations across 9 cities.</p>
             <ul className="mt-6 flex flex-wrap gap-2">
               {cities.map((c) => (
-                <li key={c.slug}><Link href={`/buy-forex/${c.slug}`} className="inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-2 text-sm font-semibold text-ink ring-1 ring-rule hover:ring-ink"><MapPin className="size-3.5 text-cobalt" aria-hidden />{c.name}</Link></li>
+                <li key={c.slug}><Link href={`/buy-forex/${c.slug}`} className="inline-flex items-center gap-1.5 rounded-[10px] bg-white px-3.5 py-2 text-sm font-semibold text-ink ring-1 ring-rule hover:ring-ink"><MapPin className="size-3.5 text-cobalt" aria-hidden />{c.name}</Link></li>
               ))}
             </ul>
           </div>
@@ -72,7 +72,7 @@ export function NotesGrid() {
           </li>
         );
       })}
-      <li className="bg-ink text-white/70 p-6 flex flex-col lg:col-span-2">
+      <li className="ink-card text-white/70 p-6 flex flex-col lg:col-span-2">
         <p className="font-display font-semibold text-xl text-white">Need another currency?</p>
         <p className="mt-2 text-[0.95rem] leading-relaxed max-w-[44ch]">Availability for other currencies and denominations is confirmed by the dealer with your quote.</p>
         <Link href="/contact" className="btn btn-light btn-sm mt-6 self-start">Ask the desk</Link>

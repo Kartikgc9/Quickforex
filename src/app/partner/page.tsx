@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { FileSignature, Target, Workflow, GraduationCap, Info } from "lucide-react";
 import { Checks } from "@/components/ui";
 import { EnquiryForm } from "@/components/enquiry-form";
-import { GuillocheWaves } from "@/components/guilloche";
+import { Aura } from "@/components/decor";
 import { FeatureRow } from "@/components/blocks";
 
 export const metadata: Metadata = {
@@ -14,8 +14,8 @@ export const metadata: Metadata = {
 export default function Partner() {
   return (
     <>
-      <section className="on-ink relative overflow-hidden bg-ink text-white/75">
-        <GuillocheWaves className="pointer-events-none absolute inset-0 size-full text-[#4d9bd6]/[0.12]" lines={24} />
+      <section className="on-ink relative overflow-hidden stage text-white/75">
+        <Aura className="pointer-events-none absolute inset-0 size-full" />
         <div className="wrap relative py-16 md:py-20 grid gap-12 lg:grid-cols-[1fr_1fr] items-start">
           <div className="lg:pt-6">
             <p className="kicker mb-6">Partnership Program</p>

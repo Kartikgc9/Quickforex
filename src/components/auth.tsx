@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { User, Building2, ArrowRight, LockKeyhole } from "lucide-react";
 import { clsx } from "clsx";
-import { GuillocheRosette } from "./guilloche";
+import { Orbit } from "./decor";
 
 function Google() {
   return (
@@ -21,8 +21,8 @@ export function AuthCard({ mode }: { mode: "login" | "signup" }) {
   return (
     <section className="py-12 md:py-20">
       <div className="wrap grid gap-10 lg:grid-cols-[1fr_1fr] items-center">
-        <div className="hidden lg:block relative h-full min-h-[520px] rounded-[28px] overflow-hidden bg-ink p-10 text-white/75">
-          <GuillocheRosette className="absolute -right-20 -bottom-20 w-[520px] text-[#4d9bd6]/25" />
+        <div className="hidden lg:block relative h-full min-h-[520px] rounded-[28px] overflow-hidden ink-card p-10 text-white/75">
+          <Orbit className="absolute -right-20 -bottom-20 w-[520px]" />
           <LockKeyhole className="size-6 text-marigold" aria-hidden />
           <p className="mt-6 font-display text-3xl font-semibold text-white max-w-[16ch] leading-tight">Rates, locks and transfer status in one account.</p>
           <p className="mt-4 max-w-[40ch] leading-relaxed">Product access remains subject to current eligibility, authorisation scope and operational readiness.</p>
@@ -30,9 +30,9 @@ export function AuthCard({ mode }: { mode: "login" | "signup" }) {
         <div className="w-full max-w-md mx-auto">
           <h1 className="t-1">{mode === "login" ? "Welcome back" : "Create your passport"}</h1>
           <p className="mt-3 text-muted">{mode === "login" ? "Sign in to send money, lock rates and track your QF Passport." : "Create an account · fees and eligibility shown before any available booking."}</p>
-          <div className="mt-8 grid grid-cols-2 rounded-full bg-paper-2 p-1" role="tablist">
-            <Link href="/login" role="tab" aria-selected={mode === "login"} className={clsx("text-center rounded-full py-2.5 text-sm font-semibold", mode === "login" ? "bg-white text-ink shadow-sm" : "text-muted")}>Sign in</Link>
-            <Link href="/signup" role="tab" aria-selected={mode === "signup"} className={clsx("text-center rounded-full py-2.5 text-sm font-semibold", mode === "signup" ? "bg-white text-ink shadow-sm" : "text-muted")}>Create account</Link>
+          <div className="mt-8 grid grid-cols-2 rounded-[12px] bg-paper-2 p-1" role="tablist">
+            <Link href="/login" role="tab" aria-selected={mode === "login"} className={clsx("text-center rounded-[10px] py-2.5 text-sm font-semibold", mode === "login" ? "bg-white text-ink shadow-sm" : "text-muted")}>Sign in</Link>
+            <Link href="/signup" role="tab" aria-selected={mode === "signup"} className={clsx("text-center rounded-[10px] py-2.5 text-sm font-semibold", mode === "signup" ? "bg-white text-ink shadow-sm" : "text-muted")}>Create account</Link>
           </div>
           {mode === "login" ? (
             <form className="mt-8 grid gap-4" onSubmit={(e) => { e.preventDefault(); setMsg("Account sign-in is not connected in this build. Contact support to access your account."); }}>

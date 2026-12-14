@@ -68,7 +68,7 @@ export default function BuyForex() {
             <div className="panel p-6">
               <h3 className="t-3">Buy forex in your city</h3>
               <ul className="mt-4 flex flex-wrap gap-2">
-                {cities.map((c) => <li key={c.slug}><Link href={`/buy-forex/${c.slug}`} className="inline-block rounded-full bg-paper px-3 py-1.5 text-sm font-medium text-ink ring-1 ring-rule-2 hover:ring-ink">{c.name}</Link></li>)}
+                {cities.map((c) => <li key={c.slug}><Link href={`/buy-forex/${c.slug}`} className="inline-block rounded-[10px] bg-paper px-3 py-1.5 text-sm font-medium text-ink ring-1 ring-rule-2 hover:ring-ink">{c.name}</Link></li>)}
               </ul>
             </div>
           </div>

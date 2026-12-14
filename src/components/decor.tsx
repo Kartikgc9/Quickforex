@@ -1,0 +1,70 @@
+import { clsx } from "clsx";
+
+/**
+ * Backdrop for dark and violet surfaces: a masked dot grid with a soft violet bloom.
+ * Pure CSS, no imagery. Extra props are accepted for call-site compatibility.
+ */
+export function Aura({ className, tone = "violet" }: { className?: string; tone?: "violet" | "plain"; lines?: number; amp?: number }) {
+  return (
+    <div className={clsx("pointer-events-none", className)} aria-hidden>
+      <div className="absolute inset-0 dotgrid [mask-image:radial-gradient(70%_80%_at_50%_0%,#000,transparent_75%)]" />
+      {tone === "violet" && (
+        <>
+          <div className="absolute -top-1/3 right-[-10%] h-[85%] w-[60%] rounded-full bg-[#8f6bff]/30 blur-[110px]" />
+          <div className="absolute -bottom-1/2 left-1/2 h-[90%] w-[80%] -translate-x-1/2 rounded-full bg-[#6720ff]/35 blur-[120px]" />
+        </>
+      )}
+    </div>
+  );
+}
+
+/** Concentric violet arcs, the "planet edge" device from the reference. Sized by className width. */
+export function Orbit({ className }: { className?: string; lines?: number }) {
+  const rings = [0, 1, 2, 3, 4, 5];
+  return (
+    <svg viewBox="0 0 600 600" className={clsx("pointer-events-none aspect-square", className)} aria-hidden fill="none">
+      <defs>
+        <linearGradient id="orbit-g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor="#ffffff" stopOpacity=".9" />
+          <stop offset=".35" stopColor="#8f6bff" stopOpacity=".8" />
+          <stop offset=".7" stopColor="#6720ff" stopOpacity=".5" />
+          <stop offset="1" stopColor="#d36bff" stopOpacity=".25" />
+        </linearGradient>
+        <radialGradient id="orbit-fill" cx=".5" cy=".5" r=".5">
+          <stop offset=".55" stopColor="#6720ff" stopOpacity="0" />
+          <stop offset="1" stopColor="#6720ff" stopOpacity=".28" />
+        </radialGradient>
+      </defs>
+      <circle cx="300" cy="300" r="290" fill="url(#orbit-fill)" />
+      {rings.map((i) => (
+        <circle key={i} cx="300" cy="300" r={290 - i * 34} stroke="url(#orbit-g)" strokeWidth={i === 0 ? 1.6 : 1} strokeOpacity={1 - i * 0.14} strokeDasharray={i % 2 ? "2 7" : undefined} />
+      ))}
+      <circle cx="300" cy="10" r="4" fill="#fff" />
+      <circle cx="505" cy="95" r="3" fill="#b9a4ff" />
+    </svg>
+  );
+}
+
+/** A smooth "rate line" with soft vertical bars, for violet call-to-action bands. */
+export function RateLine({ className }: { className?: string }) {
+  const d = "M0 300 C 60 300, 80 230, 130 232 S 200 330, 250 318 S 320 220, 380 238 S 470 270, 520 262 S 610 280, 660 250 S 740 120, 800 80 S 860 190, 900 210 S 960 170, 1000 150";
+  return (
+    <svg viewBox="0 0 1000 360" preserveAspectRatio="none" className={clsx("pointer-events-none", className)} aria-hidden fill="none">
+      <defs>
+        <linearGradient id="rl-fill" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#ffffff" stopOpacity=".16" />
+          <stop offset="1" stopColor="#ffffff" stopOpacity="0" />
+        </linearGradient>
+        <linearGradient id="rl-bar" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#ffffff" stopOpacity="0" />
+          <stop offset="1" stopColor="#ffffff" stopOpacity=".09" />
+        </linearGradient>
+      </defs>
+      {Array.from({ length: 25 }, (_, i) => (
+        <rect key={i} x={i * 41 + 8} y="60" width="14" height="300" fill="url(#rl-bar)" />
+      ))}
+      <path d={`${d} L 1000 360 L 0 360 Z`} fill="url(#rl-fill)" />
+      <path d={d} stroke="#fff" strokeOpacity=".75" strokeWidth="2" vectorEffect="non-scaling-stroke" />
+    </svg>
+  );
+}

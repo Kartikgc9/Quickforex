@@ -16,7 +16,7 @@ const fmtIn = (n: number) => (n ? Math.round(n).toLocaleString("en-IN") : "");
 
 function CcySelect({ value, onChange, list = CCY_LIST, label }: { value: Ccy; onChange: (c: Ccy) => void; list?: Ccy[]; label: string }) {
   return (
-    <label className="relative inline-flex items-center gap-2 h-11 pl-2.5 pr-8 rounded-full bg-white ring-1 ring-rule hover:ring-ink transition cursor-pointer">
+    <label className="relative inline-flex items-center gap-2 h-11 pl-2.5 pr-8 rounded-[10px] bg-white ring-1 ring-rule hover:ring-ink transition cursor-pointer">
       <Flag code={CURRENCIES[value].flag} className="size-6" />
       <span className="font-semibold text-ink text-sm">{value}</span>
       <ChevronDown className="size-4 absolute right-2.5 text-muted pointer-events-none" aria-hidden />
@@ -46,7 +46,7 @@ export function HeroQuote() {
 
   return (
     <div className="relative">
-      <div className="relative rounded-[24px] bg-white shadow-[0_40px_80px_-30px_rgb(11_31_51/0.45)] ring-1 ring-black/5">
+      <div className="relative rounded-[24px] bg-white shadow-[0_40px_80px_-30px_rgb(20_20_20/0.45)] ring-1 ring-black/5">
         <div className="flex items-center justify-between px-6 pt-5 pb-4">
           <p className="flex items-center gap-2 text-sm font-semibold text-ink"><LiveDot /> Indicative customer rate · refreshed live</p>
           <p className="text-xs text-muted tnum">Updated {updated}</p>
@@ -60,7 +60,7 @@ export function HeroQuote() {
                 <span className="font-display text-2xl font-semibold text-ink">₹</span>
                 <input id="hero-send" inputMode="numeric" value={send} onChange={(e) => setSend(fmtIn(parseAmt(e.target.value)))} className="w-full min-w-0 bg-transparent font-display text-[2rem] font-semibold text-ink tnum outline-none" />
               </div>
-              <span className="inline-flex items-center gap-2 h-11 px-3 rounded-full bg-white ring-1 ring-rule text-sm font-semibold text-ink shrink-0"><Flag code="in" className="size-6" />INR</span>
+              <span className="inline-flex items-center gap-2 h-11 px-3 rounded-[10px] bg-white ring-1 ring-rule text-sm font-semibold text-ink shrink-0"><Flag code="in" className="size-6" />INR</span>
             </div>
           </div>
         </div>
@@ -101,7 +101,7 @@ export function HeroQuote() {
       <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
         <span className="font-semibold text-white/80">Check rates</span>
         {quick.map((c) => (
-          <button key={c} onClick={() => setCcy(c)} className={clsx("tnum rounded-full px-3 py-1.5 ring-1 transition", c === ccy ? "bg-marigold text-ink ring-marigold" : "bg-white/5 ring-white/15 text-white hover:ring-white/40")}>
+          <button key={c} onClick={() => setCcy(c)} className={clsx("tnum rounded-[10px] px-3 py-1.5 ring-1 transition", c === ccy ? "bg-white text-ink ring-white" : "bg-white/5 ring-white/15 text-white hover:ring-white/40")}>
             {c} <span className={c === ccy ? "text-ink/70" : "text-white/55"}>{num(buyRate(mid[c]))}</span>
           </button>
         ))}
@@ -154,7 +154,7 @@ export function InstantQuote() {
           </div>
         </div>
       </div>
-      <div className="bg-ink text-white/80 p-6 md:p-8 flex flex-col">
+      <div className="ink-card text-white/80 p-6 md:p-8 flex flex-col">
         <p className="text-sm">Customer booking rate · indicative until locked</p>
         <p className="mt-2 font-display text-5xl font-semibold text-white tnum">{inr(rate)}<span className="text-base font-normal text-white/60 ml-2">per {ccy}</span></p>
         <p className="mt-2 text-lg text-white tnum">≈ {inr(total, 0)}</p>
@@ -249,8 +249,8 @@ export function QuoteBuilder({ variant = "quote" }: { variant?: "quote" | "start
         </div>
       </div>
 
-      <aside className="lg:sticky lg:top-28 rounded-[20px] bg-ink text-white/75 p-6 md:p-8">
-        <p className="text-sm font-semibold text-[#8cc3ee] tnum">02 · Quote summary</p>
+      <aside className="lg:sticky lg:top-28 rounded-[20px] ink-card text-white/75 p-6 md:p-8">
+        <p className="text-sm font-semibold text-[#b9a4ff] tnum">02 · Quote summary</p>
         <h2 className="t-3 mt-1 text-white">Your estimated cost</h2>
         <p className="mt-1 text-sm text-white/55">Rate, fees and taxes shown together.</p>
         <dl className="mt-6 divide-y divide-white/10 text-sm">
@@ -309,7 +309,7 @@ export function TcsCalculator() {
             <div key={k} className="flex justify-between py-3"><dt className="text-muted">{k}</dt><dd className="tnum font-semibold text-ink">{v}</dd></div>
           ))}
         </dl>
-        <div className="flex justify-between items-end pt-4 mt-1 border-t-2 border-ink">
+        <div className="flex justify-between items-end pt-4 mt-1 border-t border-rule">
           <span className="font-semibold text-ink">Total payable</span>
           <span className="font-display text-3xl font-semibold text-ink tnum">{inr(base + gst + t, 0)}</span>
         </div>
@@ -351,7 +351,7 @@ export function SellBack() {
             <input id="sb-amt" inputMode="numeric" className="field tnum" value={amt} onChange={(e) => setAmt(e.target.value.replace(/[^\d]/g, ""))} />
           </div>
         </div>
-        <div className="rounded-2xl bg-ink text-white p-5">
+        <div className="rounded-2xl ink-card text-white p-5">
           <p className="text-sm text-white/60">We pay you</p>
           <p className="font-display text-4xl font-semibold tnum mt-1">{inr(pay)}</p>
           <p className="text-sm text-white/60 mt-1 tnum">@ {inr(rate)} per {ccy} · current indicative buy rate</p>

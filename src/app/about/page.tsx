@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { GuillocheRosette, GuillocheWaves } from "@/components/guilloche";
+import { Orbit, Aura } from "@/components/decor";
 import { CtaBand } from "@/components/blocks";
 
 export const metadata: Metadata = {
@@ -35,8 +35,8 @@ const initials = (n: string) => n.split(" ").map((p) => p[0]).join("").slice(0, 
 export default function About() {
   return (
     <>
-      <section className="on-ink relative overflow-hidden bg-ink text-white/75">
-        <GuillocheRosette className="pointer-events-none absolute -right-24 top-1/2 -translate-y-1/2 w-[560px] text-[#4d9bd6]/[0.18]" />
+      <section className="on-ink relative overflow-hidden stage text-white/75">
+        <Orbit className="pointer-events-none absolute -right-24 top-1/2 -translate-y-1/2 w-[560px]" />
         <div className="wrap relative py-20 md:py-28">
           <p className="kicker mb-6">Quick Forex Limited</p>
           <h1 className="t-display text-white max-w-[16ch]">Global money support, built around clarity.</h1>
@@ -63,7 +63,7 @@ export default function About() {
               <p>We are not just enabling transactions — we are building confidence in every global financial journey.”</p>
             </blockquote>
             <figcaption className="mt-8 flex items-center gap-4 border-t border-rule pt-6">
-              <span className="grid place-items-center size-12 rounded-full bg-ink text-white font-display font-semibold">QF</span>
+              <span className="grid place-items-center size-12 rounded-[14px] bg-cobalt text-white font-display font-semibold">QF</span>
               <span><span className="block font-semibold text-ink">Yash Sharma</span><span className="block text-sm text-muted">Managing Director · Quick Forex Limited</span></span>
             </figcaption>
           </figure>
@@ -89,7 +89,7 @@ export default function About() {
           <h2 className="t-2 max-w-[22ch]">Six non-negotiable values behind every transaction.</h2>
           <dl className="mt-12 grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
             {values.map(([t, d]) => (
-              <div key={t} className="border-t-2 border-ink pt-5"><dt className="t-3">{t}</dt><dd className="mt-2 leading-relaxed text-[0.95rem]">{d}</dd></div>
+              <div key={t} className="border-t border-rule pt-5"><dt className="t-3">{t}</dt><dd className="mt-2 leading-relaxed text-[0.95rem]">{d}</dd></div>
             ))}
           </dl>
         </div>
@@ -102,7 +102,7 @@ export default function About() {
           <div className="mt-10 grid gap-5 md:grid-cols-2">
             {[["Satish Sharma", "Chairman", "Provides board leadership and long-term direction for Quick Forex Limited."], ["Yash Sharma", "Managing Director", "Leads company direction, service delivery and the next phase of Quick Forex."]].map(([n, r, d]) => (
               <article key={n} className="panel p-7 flex gap-5">
-                <span className="grid place-items-center size-16 shrink-0 rounded-2xl bg-ink text-white font-display text-xl font-semibold">{initials(n)}</span>
+                <span className="grid place-items-center size-16 shrink-0 rounded-2xl bg-[linear-gradient(180deg,#8f6bff,#6720ff)] text-white font-display text-xl font-semibold">{initials(n)}</span>
                 <div><h3 className="t-3 text-[1.35rem]">{n}</h3><p className="text-sm font-semibold text-cobalt mt-0.5">{r}</p><p className="mt-3 leading-relaxed">{d}</p></div>
               </article>
             ))}
@@ -135,14 +135,14 @@ export default function About() {
         </div>
       </section>
 
-      <section className="on-ink relative overflow-hidden bg-ink text-white/75">
-        <GuillocheWaves className="pointer-events-none absolute inset-0 size-full text-[#4d9bd6]/[0.1]" lines={20} />
+      <section className="on-ink relative overflow-hidden stage text-white/75">
+        <Aura className="pointer-events-none absolute inset-0 size-full" />
         <div className="wrap relative section grid gap-14 lg:grid-cols-2">
           <div>
             <p className="kicker mb-4">Who we serve</p>
             <h2 className="t-2 text-white">Built for every kind of global Indian.</h2>
             <ul className="mt-8 flex flex-wrap gap-2">
-              {["Students Abroad", "Travellers & MICE", "HNI & Family Office", "SMEs & Corporates", "Importers & Exporters", "Travel Operators"].map((t) => <li key={t} className="rounded-full bg-white/[0.07] ring-1 ring-white/15 px-4 py-2 text-white font-medium">{t}</li>)}
+              {["Students Abroad", "Travellers & MICE", "HNI & Family Office", "SMEs & Corporates", "Importers & Exporters", "Travel Operators"].map((t) => <li key={t} className="rounded-[10px] bg-white/[0.07] ring-1 ring-white/15 px-4 py-2 text-white font-medium">{t}</li>)}
             </ul>
           </div>
           <div>

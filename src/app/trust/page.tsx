@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowUpRight, Lock } from "lucide-react";
 import { Checks } from "@/components/ui";
-import { GuillocheRosette } from "@/components/guilloche";
+import { Orbit } from "@/components/decor";
 import { CtaBand } from "@/components/blocks";
 
 export const metadata: Metadata = {
@@ -21,8 +21,8 @@ const pillars = [
 export default function Trust() {
   return (
     <>
-      <section className="on-ink relative overflow-hidden bg-ink text-white/75">
-        <GuillocheRosette className="pointer-events-none absolute -right-24 -top-24 w-[560px] text-[#4d9bd6]/[0.2]" />
+      <section className="on-ink relative overflow-hidden stage text-white/75">
+        <Orbit className="pointer-events-none absolute -right-24 -top-24 w-[560px]" />
         <div className="wrap relative pt-16 pb-12 md:pt-24">
           <p className="kicker mb-6">Trust Center · clear customer controls</p>
           <h1 className="t-display text-white max-w-[16ch]">What you can expect before money moves.</h1>
@@ -33,7 +33,7 @@ export default function Trust() {
           </div>
           <dl className="mt-14 grid grid-cols-2 lg:grid-cols-4 gap-px bg-white/15 border-y border-white/15">
             {[["10", "Published locations"], ["Itemised quote", "Customer pricing"], ["Server confirmed", "Rate hold"], ["Reference based", "Support and tracking"]].map(([v, k]) => (
-              <div key={k} className="bg-ink py-6 px-5 flex flex-col-reverse">
+              <div key={k} className="bg-night py-6 px-5 flex flex-col-reverse">
                 <dd className="font-display text-2xl font-semibold text-white">{v}</dd>
                 <dt className="mt-1 text-sm text-white/60">{k}</dt>
               </div>
@@ -87,7 +87,7 @@ export default function Trust() {
               ))}
             </ul>
           </div>
-          <div className="rounded-[20px] bg-ink text-white/75 p-7 md:p-8 self-start">
+          <div className="rounded-[20px] ink-card text-white/75 p-7 md:p-8 self-start">
             <Lock className="size-5 text-marigold" aria-hidden />
             <h3 className="t-3 text-white mt-4">Security at a glance</h3>
             <Checks tone="light" className="mt-5" items={["HTTPS transport enforced where configured", "Private records protected by access controls", "httpOnly · Secure sessions", "Aadhaar masked (UIDAI mandate)"]} />

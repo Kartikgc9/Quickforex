@@ -17,7 +17,7 @@ export default function FaqPage() {
       <section className="section">
         <div className="wrap grid gap-12 lg:grid-cols-[2fr_1fr] items-start">
           <Faq items={mainFaqs} />
-          <aside className="rounded-[20px] bg-ink text-white/75 p-7 lg:sticky lg:top-28">
+          <aside className="rounded-[20px] ink-card text-white/75 p-7 lg:sticky lg:top-28">
             <h2 className="t-3 text-white">Still Have Questions?</h2>
             <p className="mt-3 leading-relaxed">Our team is here to help. Reach out via WhatsApp, phone, or our contact form for personalized assistance.</p>
             <div className="mt-6 grid gap-2">

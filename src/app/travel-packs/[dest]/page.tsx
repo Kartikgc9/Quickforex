@@ -47,7 +47,7 @@ export default async function Pack({ params }: { params: Promise<{ dest: string 
               <Umbrella className="size-6 text-cobalt shrink-0" aria-hidden />
               <div><h2 className="t-3">Travel Insurance Enquiry</h2><p className="mt-2 text-[0.95rem] leading-relaxed">Provider, policy wording, cover, exclusions, price and eligibility come from the insurer and are confirmed separately.</p><Link href="/insurance" className="link inline-block mt-3 text-sm">Get custom insurance quote</Link></div>
             </div>
-            <div className="rounded-[20px] bg-ink text-white/80 p-6 md:p-7">
+            <div className="rounded-[20px] ink-card text-white/80 p-6 md:p-7">
               <h2 className="t-3 text-white">Highlights</h2>
               <Checks tone="light" className="mt-4" items={p.highlights} />
             </div>

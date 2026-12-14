@@ -2,13 +2,13 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import {
   GraduationCap, HeartHandshake, Plane, CreditCard, Banknote, ArrowLeftRight, ShieldCheck, Receipt, FileText, Headset,
-  Send, Umbrella, ArrowUpRight, Zap, Eye, Users, MapPin, MessageCircle,
+  Send, Umbrella, ArrowUpRight, Zap, Eye, Users, MapPin, MessageCircle, Sparkle, Check, ChevronRight, Briefcase, Handshake,
 } from "lucide-react";
-import { GuillocheWaves } from "@/components/guilloche";
+import { Aura, RateLine } from "@/components/decor";
 import { HeroQuote, InstantQuote } from "@/components/quote-tools";
 import { Journeys } from "@/components/journeys";
 import { ForexCardArt } from "@/components/forex-card-art";
-import { Checks, SectionHead, IconTile } from "@/components/ui";
+import { Checks, SectionHead, IconTile, LiveDot } from "@/components/ui";
 import { branches } from "@/lib/data";
 
 export const metadata: Metadata = {
@@ -32,6 +32,8 @@ const personas = [
   { k: "For Businesses", t: "I’m a Business", d: "Vendor payouts · imports · MICE · institutional rates.", tags: ["Dedicated RM", "GST-compliant invoices", "Treasury desk access"], cta: ["Get Business Quote", "/for/business"], alt: ["Open Business Suite", "/business"] },
   { k: "For Partners", t: "I’m a Partner", d: "Travel agents · consultants · fintechs — earn recurring commissions.", tags: ["Tiered commission ladder", "Bulk CSV remittance", "API + sandbox"], cta: ["Become a Partner", "/partner"], alt: ["Partner Portal", "/partner/dashboard"] },
 ];
+
+const personaIcon = [GraduationCap, Plane, Briefcase, Handshake];
 
 const services = [
   { icon: Banknote, t: "Foreign Currency Notes", d: "Currency availability and branch pick-up or delivery options are confirmed with your quote.", h: "/buy-forex" },
@@ -66,46 +68,69 @@ export default function Home() {
   return (
     <>
       {/* ───────────── Hero ───────────── */}
-      <section className="on-ink relative overflow-hidden bg-ink text-white/75">
-        <GuillocheWaves className="pointer-events-none absolute inset-x-0 top-0 h-full w-full text-[#4d9bd6]/[0.14]" lines={28} />
-        <div className="pointer-events-none absolute -right-40 -top-40 size-[640px] rounded-full bg-cobalt/25 blur-[120px]" aria-hidden />
-        <div className="wrap relative grid gap-14 lg:grid-cols-[1.1fr_1fr] lg:gap-16 pt-14 pb-20 md:pt-20 md:pb-24 items-center">
-          <div>
-            <p className="kicker mb-6">Foreign Exchange · Clear Quotes · Guided Support</p>
-            <h1 className="t-display text-white max-w-[15ch]">Forex, Travel Cards &amp; Global Remittances Made Simple</h1>
-            <p className="lede mt-6 text-white/70">Request a customer quote for foreign exchange and outward remittance. Eligibility, availability, pricing and timing are confirmed before booking.</p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/start" className="btn btn-primary">Send Money Abroad</Link>
-              <Link href="#rates" className="btn btn-outline-light">Check Rates</Link>
+      <section className="relative overflow-hidden">
+        <div className="pointer-events-none absolute inset-x-0 top-0 h-80 dotgrid-ink [mask-image:linear-gradient(180deg,#000,transparent)]" aria-hidden />
+        <div className="wrap relative pt-12 pb-14 md:pt-20 md:pb-20">
+          <p className="inline-flex max-w-full items-center gap-2.5 rounded-[10px] border border-[#ddd0ff] bg-white/80 py-1 pl-1 pr-3 text-[0.85rem] shadow-[0_1px_2px_rgb(20_20_20/0.04)]">
+            <span className="inline-flex items-center gap-1.5 rounded-[7px] bg-cobalt-wash px-2 py-0.5 text-xs font-medium text-cobalt"><LiveDot />Live</span>
+            <span className="text-cobalt-deep leading-snug">Foreign Exchange · Clear Quotes · Guided Support</span>
+          </p>
+          <div className="mt-8 grid gap-8 lg:grid-cols-[1.3fr_1fr] lg:gap-16 lg:items-end">
+            <h1 className="t-display max-w-[15ch]">Forex, Travel Cards &amp; Global Remittances Made Simple</h1>
+            <div className="lg:pb-2">
+              <p className="lede">Request a customer quote for foreign exchange and outward remittance. Eligibility, availability, pricing and timing are confirmed before booking.</p>
+              <div className="mt-7 flex flex-wrap gap-3">
+                <Link href="/start" className="btn btn-primary">Send Money Abroad</Link>
+                <Link href="#rates" className="btn btn-ghost">Check Rates</Link>
+              </div>
             </div>
-            <ul className="mt-10 grid sm:grid-cols-2 gap-px rounded-2xl overflow-hidden bg-white/10">
-              {heroLinks.map(({ icon: Icon, t, d, h }) => (
-                <li key={t}>
-                  <Link href={h} className="group flex gap-3 h-full bg-ink/80 hover:bg-ink-2 px-4 py-3.5 transition-colors">
-                    <Icon className="size-5 mt-0.5 text-marigold shrink-0" aria-hidden />
-                    <span className="min-w-0">
-                      <span className="flex items-center gap-1 font-semibold text-white text-[0.95rem]">{t}<ArrowUpRight className="size-3.5 opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition" aria-hidden /></span>
-                      <span className="block text-[0.8rem] text-white/55 leading-snug mt-0.5">{d}</span>
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
           </div>
-          <HeroQuote />
+        </div>
+      </section>
+
+      <section className="on-ink stage relative overflow-hidden text-white/75">
+        <Aura className="absolute inset-0 size-full" tone="plain" />
+        <div className="relative mx-auto w-fit">
+          <span className="absolute right-full top-0 size-6 bg-[radial-gradient(circle_at_0_100%,transparent_23.5px,var(--color-paper)_24px)]" aria-hidden />
+          <span className="absolute left-full top-0 size-6 bg-[radial-gradient(circle_at_100%_100%,transparent_23.5px,var(--color-paper)_24px)]" aria-hidden />
+          <p className="flex items-center gap-2 rounded-b-[24px] bg-paper px-7 pb-3 pt-2 text-sm text-ink">
+            <Sparkle className="size-4 text-cobalt" aria-hidden /> Live Rates
+          </p>
+        </div>
+        <div className="wrap relative pt-12 pb-16 md:pt-16 md:pb-24">
+          <div className="rounded-[24px] border border-white/15 bg-white/[0.04] p-2 shadow-[0_40px_120px_-40px_rgb(103_32_255/0.6)] backdrop-blur-sm">
+            <div className="grid gap-2 lg:grid-cols-[1fr_460px]">
+              <div className="rounded-[18px] bg-white/[0.04] ring-1 ring-inset ring-white/10 p-5 md:p-7 flex flex-col">
+                <ul className="grid sm:grid-cols-2 sm:auto-rows-fr gap-2 h-full">
+                  {heroLinks.map(({ icon: Icon, t, d, h }) => (
+                    <li key={t}>
+                      <Link href={h} className="group flex items-center gap-3 h-full rounded-[14px] bg-white/[0.04] ring-1 ring-inset ring-white/10 hover:bg-white/[0.09] hover:ring-white/25 px-4 py-4 transition">
+                        <span className="grid place-items-center size-9 shrink-0 rounded-[10px] bg-[linear-gradient(180deg,#8f6bff,#6720ff)] text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.3)]"><Icon className="size-[18px]" aria-hidden /></span>
+                        <span className="min-w-0">
+                          <span className="flex items-center gap-1 font-medium text-white text-[0.95rem]">{t}<ArrowUpRight className="size-3.5 opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition" aria-hidden /></span>
+                          <span className="block text-[0.8rem] text-white/55 leading-snug mt-0.5">{d}</span>
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="p-1 sm:p-3"><HeroQuote /></div>
+            </div>
+          </div>
         </div>
       </section>
 
       {/* ───────────── Assurance strip ───────────── */}
-      <section className="bg-white border-b border-rule-2">
-        <ul className="wrap grid grid-cols-2 lg:grid-cols-4">
+      <section>
+        <ul className="wrap grid grid-cols-2 lg:grid-cols-4 py-4">
           {[
             [ShieldCheck, "Eligibility checked before booking"], [Receipt, "Itemised customer quote"],
             [FileText, "Purpose-specific document guidance"], [Users, "Human support available"],
           ].map(([Icon, t], i) => {
             const I = Icon as typeof ShieldCheck;
             return (
-              <li key={i} className="flex items-center gap-3 py-5 px-2 lg:px-6 text-sm font-semibold text-ink border-rule-2 [&:nth-child(n+3)]:border-t lg:[&:nth-child(n+3)]:border-t-0 lg:[&:not(:first-child)]:border-l">
+              <li key={i} className="flex flex-col items-center text-center gap-2.5 py-6 px-3 text-sm font-medium text-ink border-dashed border-rule [&:nth-child(n+3)]:border-t lg:[&:nth-child(n+3)]:border-t-0 [&:nth-child(even)]:border-l lg:[&:not(:first-child)]:border-l">
                 <I className="size-5 text-cobalt shrink-0" aria-hidden />{t as string}
               </li>
             );
@@ -117,43 +142,55 @@ export default function Home() {
       <section className="section">
         <div className="wrap">
           <SectionHead kicker="India's Trusted Cross-Border Financial Partner" title="What are you looking for today?" lede="Tell us who you are and we'll take you to the fastest path — 3 clicks to transaction." />
-          <div className="panel grid md:grid-cols-2 xl:grid-cols-4 overflow-hidden">
-            {personas.map((p, i) => (
-              <article key={p.k} className={`flex flex-col p-7 border-rule-2 ${i > 0 ? "border-t md:border-t-0" : ""} ${i % 2 === 1 ? "md:border-l" : ""} ${i >= 2 ? "md:border-t xl:border-t-0" : ""} ${i === 2 ? "xl:border-l" : ""}`}>
-                <p className="text-sm text-muted">{p.k}</p>
-                <h3 className="t-3 mt-1 text-[1.45rem]">{p.t}</h3>
-                <p className="mt-3 text-[0.95rem] leading-relaxed">{p.d}</p>
-                <ul className="mt-5 space-y-2 text-sm text-ink">
-                  {p.tags.map((t) => <li key={t} className="flex gap-2"><span className="mt-[0.55em] size-1.5 rounded-full bg-cobalt shrink-0" aria-hidden />{t}</li>)}
-                </ul>
-                <div className="mt-auto pt-7 flex flex-col gap-3">
-                  <Link href={p.cta[1]} className="btn btn-ink btn-sm w-full">{p.cta[0]}</Link>
-                  <Link href={p.alt[1]} className="link text-sm text-center">{p.alt[0]}</Link>
-                </div>
-              </article>
-            ))}
+          <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+            {personas.map((p, i) => {
+              const Icon = personaIcon[i];
+              return (
+                <article key={p.k} className="panel group relative flex flex-col overflow-hidden">
+                  <div className="relative grid h-40 place-items-center border-b border-rule-2 bg-[linear-gradient(180deg,#fff,#faf8ff)]">
+                    <div className="absolute inset-0 dotgrid-ink [mask-image:radial-gradient(60%_70%_at_50%_50%,#000,transparent)]" aria-hidden />
+                    <span className="relative grid place-items-center size-[72px] rounded-[20px] bg-[linear-gradient(180deg,#8f6bff,#6720ff)] text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.35),0_18px_30px_-12px_rgb(103_32_255/0.6)] rotate-[-6deg] transition-transform group-hover:rotate-0" aria-hidden>
+                      <Icon className="size-8" strokeWidth={1.6} />
+                    </span>
+                    <Link href={p.alt[1]} aria-label={p.alt[0]} className="absolute right-3 top-3 grid place-items-center size-8 rounded-[8px] bg-white ring-1 ring-rule text-cobalt hover:ring-cobalt transition"><ArrowUpRight className="size-4" aria-hidden /></Link>
+                  </div>
+                  <div className="flex flex-1 flex-col p-6">
+                    <p className="text-sm text-muted">{p.k}</p>
+                    <h3 className="t-3 mt-1 text-[1.35rem]">{p.t}</h3>
+                    <p className="mt-2.5 text-[0.95rem] leading-relaxed text-muted">{p.d}</p>
+                    <ul className="mt-5 space-y-2 text-sm text-ink">
+                      {p.tags.map((t) => <li key={t} className="flex gap-2"><Check className="mt-[3px] size-3.5 text-cobalt shrink-0" strokeWidth={2.5} aria-hidden />{t}</li>)}
+                    </ul>
+                    <div className="mt-auto pt-7 flex flex-col gap-3">
+                      <Link href={p.cta[1]} className="btn btn-ink btn-sm w-full">{p.cta[0]}</Link>
+                      <Link href={p.alt[1]} className="chev-link justify-center text-sm">{p.alt[0]}<ChevronRight className="size-4" aria-hidden /></Link>
+                    </div>
+                  </div>
+                </article>
+              );
+            })}
           </div>
           <p className="mt-5 text-sm text-muted">Eligibility · Itemised · Location availability confirmed per request</p>
         </div>
       </section>
 
       {/* ───────────── Services index ───────────── */}
-      <section className="section bg-white border-y border-rule-2">
+      <section className="section">
         <div className="wrap grid gap-12 lg:grid-cols-[1fr_2fr]">
           <div className="lg:sticky lg:top-32 self-start">
             <SectionHead kicker="What we do" title="One platform for every forex need" lede="From travel money to supplier-payment enquiries, each service has its own availability, documents and confirmation steps." className="!mb-0" />
             <Link href="/services" className="btn btn-ghost mt-8">View all services</Link>
           </div>
-          <ul className="border-t border-rule">
+          <ul className="panel overflow-hidden divide-y divide-rule-2">
             {services.map(({ icon: Icon, t, d, h }) => (
-              <li key={t} className="border-b border-rule">
-                <Link href={h} className="group grid grid-cols-[auto_1fr_auto] gap-5 items-start py-6">
+              <li key={t}>
+                <Link href={h} className="group grid grid-cols-[auto_1fr_auto] gap-5 items-start px-5 py-6 md:px-7 hover:bg-[#fcfbff] transition-colors">
                   <IconTile><Icon className="size-5" /></IconTile>
                   <span>
-                    <span className="block font-display text-xl font-semibold text-ink group-hover:text-cobalt transition-colors">{t}</span>
-                    <span className="block mt-1.5 leading-relaxed max-w-[56ch]">{d}</span>
+                    <span className="block font-display text-xl font-semibold tracking-tight text-ink group-hover:text-cobalt transition-colors">{t}</span>
+                    <span className="block mt-1.5 leading-relaxed max-w-[56ch] text-muted">{d}</span>
                   </span>
-                  <span className="hidden sm:grid place-items-center size-10 rounded-full ring-1 ring-rule text-ink group-hover:bg-ink group-hover:text-white group-hover:ring-ink transition" aria-label="Learn more">
+                  <span className="hidden sm:grid place-items-center size-9 rounded-[10px] ring-1 ring-rule text-cobalt group-hover:bg-cobalt group-hover:text-white group-hover:ring-cobalt transition" aria-label="Learn more">
                     <ArrowUpRight className="size-4" aria-hidden />
                   </span>
                 </Link>
@@ -172,14 +209,22 @@ export default function Home() {
       </section>
 
       {/* ───────────── Why ───────────── */}
-      <section className="section bg-paper-2/70 border-y border-rule-2">
-        <div className="wrap grid gap-12 lg:grid-cols-2">
-          <SectionHead kicker="Why Quick Forex" title="Banking-grade trust, fintech-grade convenience" className="!mb-0" />
-          <dl className="grid gap-x-10 gap-y-10 sm:grid-cols-2">
+      <section className="on-ink stage relative overflow-hidden text-white/70">
+        <Aura className="absolute inset-0 size-full" tone="plain" />
+        <div className="wrap relative py-20 md:py-28">
+          <div className="text-center">
+            <p className="kicker mb-3">Why Quick Forex</p>
+            <h2 className="t-1 text-white max-w-[20ch] mx-auto">Banking-grade trust, fintech-grade convenience</h2>
+          </div>
+          <dl className="mt-16 grid sm:grid-cols-2 lg:grid-cols-4">
             {why.map(({ icon: Icon, t, d }) => (
-              <div key={t}>
-                <dt className="flex items-center gap-3"><Icon className="size-5 text-cobalt" aria-hidden /><span className="font-display text-lg font-semibold text-ink">{t}</span></dt>
-                <dd className="mt-3 leading-relaxed text-[0.95rem]">{d}</dd>
+              <div key={t} className="flex flex-col items-center text-center px-6 py-8 border-dashed border-white/15 sm:[&:nth-child(even)]:border-l lg:[&:not(:first-child)]:border-l [&:not(:first-child)]:border-t sm:[&:nth-child(2)]:border-t-0 lg:[&:not(:first-child)]:border-t-0">
+                <span className="relative grid place-items-center size-20 rounded-full bg-[radial-gradient(circle_at_50%_30%,#9b7bff,#6720ff_55%,#3a14a8)] shadow-[0_0_50px_-6px_rgb(103_32_255/0.8),inset_0_1px_0_rgb(255_255_255/0.4)]" aria-hidden>
+                  <span className="absolute -inset-3 rounded-full dotgrid opacity-50 [mask-image:radial-gradient(circle,#000_55%,transparent_72%)]" />
+                  <Icon className="relative size-8 text-white" strokeWidth={1.6} />
+                </span>
+                <dt className="mt-6 font-display text-lg font-semibold tracking-tight text-white">{t}</dt>
+                <dd className="mt-2.5 leading-relaxed text-[0.92rem] text-white/60 max-w-[34ch]">{d}</dd>
               </div>
             ))}
           </dl>
@@ -202,17 +247,17 @@ export default function Home() {
       </section>
 
       {/* ───────────── Five steps ───────────── */}
-      <section className="section bg-white border-y border-rule-2">
+      <section className="section">
         <div className="wrap">
           <SectionHead kicker="Send Money Abroad" title="From quote to credit · in five steps" lede="Designed for students, families and businesses who want an itemised, TCS-aware customer quote and guided documentation." />
-          <ol className="grid gap-8 md:grid-cols-5 md:gap-6 relative">
-            <span className="hidden md:block absolute top-5 left-5 right-5 h-px bg-rule" aria-hidden />
+          <ol className="panel p-6 md:p-8 grid gap-8 md:grid-cols-5 md:gap-6 relative">
+            <span className="hidden md:block absolute top-[52px] left-12 right-12 h-px border-t border-dashed border-[#cdbfff]" aria-hidden />
             {steps.map((s, i) => (
               <li key={s.t} className="relative flex md:block gap-5">
-                <span className="relative z-10 grid place-items-center size-10 shrink-0 rounded-full bg-ink text-white font-display font-semibold tnum ring-8 ring-white">{String(i + 1).padStart(2, "0")}</span>
+                <span className="relative z-10 grid place-items-center size-10 shrink-0 rounded-[12px] bg-[linear-gradient(180deg,#8f6bff,#6720ff)] text-white font-display font-semibold tnum ring-8 ring-white shadow-[inset_0_1px_0_rgb(255_255_255/0.3)]">{String(i + 1).padStart(2, "0")}</span>
                 <div className="md:mt-6">
                   <h3 className="t-3">{s.t}</h3>
-                  <p className="mt-2 text-[0.95rem] leading-relaxed">{s.d}</p>
+                  <p className="mt-2 text-[0.92rem] leading-relaxed text-muted">{s.d}</p>
                 </div>
               </li>
             ))}
@@ -234,7 +279,7 @@ export default function Home() {
       </section>
 
       {/* ───────────── Before you book ───────────── */}
-      <section className="section bg-white border-y border-rule-2">
+      <section className="section">
         <div className="wrap grid gap-14 lg:grid-cols-2 items-center">
           <div>
             <SectionHead kicker="Before you book" title="Know what is confirmed, before money moves." lede="Your customer quote separates the booking rate, available reference rate, fees, GST and applicable TCS. Product availability, documents and timing are confirmed for your specific request before execution." className="!mb-8" />
@@ -245,10 +290,10 @@ export default function Home() {
             </div>
             <p className="mt-5 text-sm text-muted">Final terms come from the confirmed customer quote and applicable policy.</p>
           </div>
-          <div className="relative rounded-[24px] bg-paper p-3 ring-1 ring-rule-2">
+          <div className="relative rounded-[24px] bg-[linear-gradient(180deg,#f3eeff,#fafaf9)] p-3 ring-1 ring-[#e6dcff]">
             <div className="rounded-[18px] bg-white p-6 ring-1 ring-rule-2">
               <div className="flex items-center gap-3 pb-5 border-b border-dashed border-rule">
-                <IconTile className="bg-ink text-white"><Receipt className="size-5" /></IconTile>
+                <IconTile className="!bg-cobalt !text-white"><Receipt className="size-5" /></IconTile>
                 <div><p className="text-sm text-muted">Customer quote</p><p className="font-display text-lg font-semibold text-ink">Clear before confirmation</p></div>
               </div>
               <dl className="divide-y divide-rule-2">
@@ -270,12 +315,12 @@ export default function Home() {
           <div>
             <SectionHead kicker="Digital · Human · Always" title="Digital convenience. Human support." lede="Published branch locations backed by a forex support desk, WhatsApp, and email. Talk to a forex specialist about your specific request." className="!mb-8" />
             <div className="grid gap-3 sm:grid-cols-2">
-              <Link href="/locations" className="group panel p-5 hover:ring-1 hover:ring-ink transition">
+              <Link href="/locations" className="group panel p-5 hover:border-cobalt/40 transition">
                 <MapPin className="size-5 text-cobalt" aria-hidden />
                 <p className="mt-4 font-display font-semibold text-ink text-lg">Find a Branch</p>
                 <p className="mt-1 text-sm text-muted">Published locations · pickup timing confirmed before booking</p>
               </Link>
-              <Link href="/contact" className="group panel p-5 hover:ring-1 hover:ring-ink transition">
+              <Link href="/contact" className="group panel p-5 hover:border-cobalt/40 transition">
                 <MessageCircle className="size-5 text-cobalt" aria-hidden />
                 <p className="mt-4 font-display font-semibold text-ink text-lg">Talk to a Forex Expert</p>
                 <p className="mt-1 text-sm text-muted">Call · WhatsApp · email</p>
@@ -299,14 +344,14 @@ export default function Home() {
       {/* ───────────── Final CTA ───────────── */}
       <section className="pb-20 md:pb-28">
         <div className="wrap">
-          <div className="on-ink relative overflow-hidden rounded-[28px] bg-cobalt-deep text-white px-6 py-14 md:px-14 md:py-16">
-            <GuillocheWaves className="pointer-events-none absolute inset-0 size-full text-white/[0.08]" lines={20} />
-            <div className="relative max-w-3xl">
-              <p className="kicker mb-4 !text-white/70">Start with a clear quote</p>
+          <div className="on-ink violet-band relative overflow-hidden rounded-[20px] text-white px-6 py-14 md:px-14 md:py-20 text-center">
+            <RateLine className="absolute inset-x-0 bottom-0 h-[58%] w-full" />
+            <div className="relative mx-auto max-w-2xl">
+              <p className="kicker mb-4">Start with a clear quote</p>
               <h2 className="t-1 text-white">Start your forex journey with Quick Forex</h2>
-              <p className="lede mt-4 text-white/75">No signup fees · itemised pricing · eligibility and operational checks before every booking.</p>
+              <p className="mt-4 text-white/80 leading-relaxed">No signup fees · itemised pricing · eligibility and operational checks before every booking.</p>
             </div>
-            <div className="relative mt-10 flex flex-wrap gap-2">
+            <div className="relative mt-9 flex flex-wrap justify-center gap-2">
               {finalLinks.map(([t, h], i) => (
                 <Link key={t} href={h} className={i < 3 ? "btn btn-light btn-sm" : "btn btn-outline-light btn-sm"}>
                   {t}

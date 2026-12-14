@@ -19,7 +19,7 @@ export function SupportPage() {
             <a href={site.phoneHref} className="panel p-5 flex gap-4 hover:ring-1 hover:ring-ink"><Phone className="size-5 text-cobalt mt-0.5" aria-hidden /><span><span className="block text-sm text-muted">Call / WhatsApp</span><span className="block font-semibold text-ink tnum">{site.phone}</span></span></a>
             <a href={`mailto:${site.email}`} className="panel p-5 flex gap-4 hover:ring-1 hover:ring-ink"><Mail className="size-5 text-cobalt mt-0.5" aria-hidden /><span><span className="block text-sm text-muted">Email</span><span className="block font-semibold text-ink">{site.email}</span></span></a>
             <Link href="/faq" className="panel p-5 flex gap-4 hover:ring-1 hover:ring-ink"><BookOpen className="size-5 text-cobalt mt-0.5" aria-hidden /><span><span className="block text-sm text-muted">Quick answers</span><span className="block font-semibold text-ink">Browse the FAQ</span></span></Link>
-            <div className="rounded-[20px] bg-ink text-white/75 p-6 mt-2">
+            <div className="rounded-[20px] ink-card text-white/75 p-6 mt-2">
               <h2 className="text-white font-semibold">Escalation path</h2>
               <ol className="mt-4 space-y-3 text-sm">
                 <li className="flex gap-3"><span className="font-display font-semibold text-marigold tnum">1</span><span><strong className="text-white">Acknowledgement</strong> — within 1 business day</span></li>

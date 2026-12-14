@@ -1,17 +1,16 @@
 import Link from "next/link";
 import { Phone, Mail, MapPin, Globe, ShieldCheck, BadgeCheck } from "lucide-react";
 import { Logo } from "./ui";
-import { GuillocheRosette } from "./guilloche";
 import { footer, site } from "@/lib/site";
 
 function Col({ title, links }: { title: string; links: { name: string; href: string }[] }) {
   return (
     <div>
-      <h3 className="font-sans text-sm font-semibold text-white mb-4">{title}</h3>
-      <ul className="space-y-2.5">
+      <h3 className="font-sans text-[0.78rem] font-medium uppercase tracking-[0.04em] text-white mb-5">{title}</h3>
+      <ul className="space-y-3">
         {links.map((l) => (
           <li key={l.name}>
-            <Link href={l.href} className="text-[0.92rem] text-white/65 hover:text-white transition-colors">{l.name}</Link>
+            <Link href={l.href} className="text-[0.92rem] text-white/60 hover:text-white transition-colors">{l.name}</Link>
           </li>
         ))}
       </ul>
@@ -31,55 +30,58 @@ const socials = [
 
 export function Footer() {
   return (
-    <footer className="on-ink relative overflow-hidden bg-ink text-white/70 mt-auto">
-      <GuillocheRosette className="pointer-events-none absolute -left-[310px] -bottom-[310px] w-[620px] text-white/[0.05]" />
-      <div className="wrap relative pt-16 md:pt-20 pb-10">
-        <div className="grid gap-12 lg:grid-cols-[1fr_2.6fr]">
-          <div className="max-w-sm">
-            <Logo light />
-            <p className="mt-5 text-[0.92rem] leading-relaxed text-white/65">{site.description}</p>
-            <p className="mt-5 flex items-center gap-2 text-sm"><Globe className="size-4 text-white/50" aria-hidden /> www.quickforex.in</p>
-            <p className="mt-2 flex items-start gap-2 text-sm"><BadgeCheck className="size-4 mt-0.5 text-white/50 shrink-0" aria-hidden /> Published branch directory · confirm service before visiting</p>
-            <ul className="flex gap-2 mt-6">
-              {socials.map((s) => (
-                <li key={s.name}>
-                  <a href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name} className="grid place-items-center size-10 rounded-full bg-white/[0.07] text-white/80 hover:bg-white hover:text-ink transition-colors">
-                    <SocialIcon d={s.d} />
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div className="grid gap-10 sm:grid-cols-2 xl:grid-cols-[1fr_1fr_1fr_1.35fr]">
-            <Col title="Quick Links" links={footer.quick} />
-            <div className="space-y-10">
-              <Col title="Our Services" links={footer.services} />
-            </div>
-            <Col title="For Businesses" links={footer.business} />
-            <div>
-              <h3 className="font-sans text-sm font-semibold text-white mb-4">Contact Us</h3>
-              <ul className="space-y-4 text-[0.92rem]">
-                <li className="flex gap-3"><Phone className="size-4 mt-1 text-white/50 shrink-0" aria-hidden />
-                  <span><a href={site.phoneHref} className="text-white hover:underline tnum">{site.phone}</a><span className="block text-xs text-white/50">Call · WhatsApp</span></span>
-                </li>
-                <li className="flex gap-3"><Mail className="size-4 mt-1 text-white/50 shrink-0" aria-hidden /><a href={`mailto:${site.email}`} className="text-white hover:underline">{site.email}</a></li>
-                <li className="flex gap-3"><MapPin className="size-4 mt-1 text-white/50 shrink-0" aria-hidden /><span>{site.address}</span></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-        <div className="mt-14 flex gap-3 items-start rounded-2xl border border-white/10 bg-white/[0.03] p-5 max-w-2xl">
-          <ShieldCheck className="size-5 text-marigold shrink-0 mt-0.5" aria-hidden />
-          <p className="text-sm"><span className="font-semibold text-white">Transaction checks. </span>Each booking remains subject to its purpose, customer details, documents, eligibility and available processing route.</p>
-        </div>
-        <div className="mt-10 pt-8 border-t border-white/10 flex flex-col lg:flex-row gap-6 lg:items-center justify-between text-sm">
-          <p className="text-white/50">© {new Date().getFullYear()} Quick Forex Limited. All rights reserved.</p>
-          <ul className="flex flex-wrap gap-x-5 gap-y-2">
-            {footer.legal.map((l) => (
-              <li key={l.href}><Link href={l.href} className="text-white/60 hover:text-white">{l.name}</Link></li>
+    <footer className="on-ink relative overflow-hidden bg-night text-white/65 mt-auto">
+      <div className="wrap relative">
+        <div className="flex flex-wrap items-center justify-between gap-6 py-8 border-b border-white/10">
+          <Logo light />
+          <ul className="flex gap-1">
+            {socials.map((s) => (
+              <li key={s.name}>
+                <a href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name} className="grid place-items-center size-10 rounded-[10px] text-white/75 hover:bg-white/10 hover:text-white transition-colors">
+                  <SocialIcon d={s.d} />
+                </a>
+              </li>
             ))}
           </ul>
         </div>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-[1.3fr_0.9fr_1.05fr_1fr_1.3fr] lg:divide-x divide-white/10 border-b border-white/10">
+          <div className="py-10 lg:pr-8">
+            <p className="text-[0.92rem] leading-relaxed text-white/60 max-w-sm">{site.description}</p>
+            <p className="mt-5 flex items-center gap-2 text-sm"><Globe className="size-4 text-white/45" aria-hidden /> www.quickforex.in</p>
+            <p className="mt-2 flex items-start gap-2 text-sm"><BadgeCheck className="size-4 mt-0.5 text-white/45 shrink-0" aria-hidden /> Published branch directory · confirm service before visiting</p>
+          </div>
+          <div className="py-10 lg:px-8"><Col title="Quick Links" links={footer.quick} /></div>
+          <div className="py-10 lg:px-8"><Col title="Our Services" links={footer.services} /></div>
+          <div className="py-10 lg:px-8"><Col title="For Businesses" links={footer.business} /></div>
+          <div className="py-10 lg:pl-8">
+            <h3 className="font-sans text-[0.78rem] font-medium uppercase tracking-[0.04em] text-white mb-5">Contact Us</h3>
+            <ul className="space-y-4 text-[0.92rem]">
+              <li className="flex gap-3"><Phone className="size-4 mt-1 text-white/45 shrink-0" aria-hidden />
+                <span><a href={site.phoneHref} className="text-white hover:underline tnum">{site.phone}</a><span className="block text-xs text-white/45">Call · WhatsApp</span></span>
+              </li>
+              <li className="flex gap-3 min-w-0"><Mail className="size-4 mt-1 text-white/45 shrink-0" aria-hidden /><a href={`mailto:${site.email}`} className="text-white hover:underline break-all">{site.email}</a></li>
+              <li className="flex gap-3"><MapPin className="size-4 mt-1 text-white/45 shrink-0" aria-hidden /><span>{site.address}</span></li>
+            </ul>
+          </div>
+        </div>
+        <div className="py-8 flex gap-3 items-start max-w-3xl">
+          <ShieldCheck className="size-5 text-[#b9a4ff] shrink-0 mt-0.5" aria-hidden />
+          <p className="text-sm"><span className="font-medium text-white">Transaction checks. </span>Each booking remains subject to its purpose, customer details, documents, eligibility and available processing route.</p>
+        </div>
+        <div className="pb-8 flex flex-col-reverse gap-5 lg:flex-row lg:items-center lg:justify-between text-sm">
+          <p className="text-white/45">© {new Date().getFullYear()} Quick Forex Limited. All rights reserved.</p>
+          <ul className="flex flex-wrap gap-x-5 gap-y-2">
+            {footer.legal.map((l) => (
+              <li key={l.href}><Link href={l.href} className="text-white/55 hover:text-white">{l.name}</Link></li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      <div className="relative select-none" aria-hidden>
+        <p className="wrap font-display font-bold tracking-[-0.06em] leading-[0.8] text-[clamp(3rem,16vw,14.3rem)] whitespace-nowrap translate-y-[14%] bg-[linear-gradient(180deg,#8f6bff_0%,#6720ff_45%,#2a0f80_100%)] bg-clip-text text-transparent">
+          Quick Forex
+        </p>
+        <div className="absolute inset-0 dotgrid opacity-60 [mask-image:linear-gradient(180deg,transparent,#000)]" />
       </div>
     </footer>
   );

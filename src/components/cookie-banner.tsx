@@ -23,7 +23,7 @@ export function CookieBanner() {
 
   return (
     <div role="dialog" aria-label="Cookie preferences" className="fixed inset-x-3 bottom-3 z-[55] sm:inset-x-auto sm:left-1/2 sm:-translate-x-1/2 sm:w-[min(760px,calc(100vw-2rem))]">
-      <div className="panel shadow-[0_20px_50px_-15px_rgb(11_31_51/0.35)] p-5">
+      <div className="panel shadow-[0_20px_50px_-15px_rgb(20_20_20/0.35)] p-5">
         <div className="flex gap-4">
           <span className="hidden sm:grid place-items-center size-10 rounded-xl bg-paper text-ink shrink-0"><Cookie className="size-5" aria-hidden /></span>
           <div className="flex-1">

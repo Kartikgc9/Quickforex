@@ -53,7 +53,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                 </li>
               </ul>
             </div>
-            <div className="rounded-[20px] bg-ink text-white/80 p-7 md:p-8">
+            <div className="rounded-[20px] ink-card text-white/80 p-7 md:p-8">
               <h2 className="t-3 text-white">All services in {c.name}</h2>
               <Checks tone="light" className="mt-6" items={["Foreign currency cash", "Visa-powered forex cards", "SWIFT wire transfers", "Student & corporate forex", "Travel insurance"]} />
               <Link href="/quote?service=buy_forex" className="btn btn-light w-full mt-8">Start Your Order</Link>

@@ -20,7 +20,7 @@ export function BranchList({ filter = true }: { filter?: boolean }) {
         <div className="flex flex-wrap items-center gap-2 mb-8" role="group" aria-label="Filter by state">
           <span className="text-sm font-semibold text-muted mr-1">Filter:</span>
           {[[null, `All (${branches.length})`] as const, ...states.map(([st, n]) => [st, `${st} (${n})`] as const)].map(([v, l]) => (
-            <button key={l} onClick={() => setS(v)} aria-pressed={s === v} className={clsx("rounded-full px-3.5 py-2 text-sm font-semibold ring-1 transition", s === v ? "bg-ink text-white ring-ink" : "bg-white text-ink ring-rule hover:ring-ink")}>{l}</button>
+            <button key={l} onClick={() => setS(v)} aria-pressed={s === v} className={clsx("rounded-[10px] px-3.5 py-2 text-sm font-semibold ring-1 transition", s === v ? "bg-ink text-white ring-ink" : "bg-white text-ink ring-rule hover:ring-ink")}>{l}</button>
           ))}
         </div>
       )}

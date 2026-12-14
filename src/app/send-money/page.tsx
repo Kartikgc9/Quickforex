@@ -59,7 +59,7 @@ export default function SendMoney() {
               {how.map((s, i) => (
                 <li key={s} className="relative flex gap-5 pb-8 last:pb-0">
                   {i < how.length - 1 && <span className="absolute left-5 top-10 bottom-0 w-px bg-rule" aria-hidden />}
-                  <span className="relative grid place-items-center size-10 shrink-0 rounded-full bg-ink text-white font-display font-semibold tnum">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="relative grid place-items-center size-10 shrink-0 rounded-[12px] bg-cobalt text-white font-display font-semibold tnum">{String(i + 1).padStart(2, "0")}</span>
                   <p className="pt-2 text-ink font-medium leading-relaxed">{s}</p>
                 </li>
               ))}

@@ -1,11 +1,11 @@
 import Image from "next/image";
-import { GuillocheRosette, GuillocheWaves } from "./guilloche";
+import { Orbit, Aura } from "./decor";
 
 export function ForexCardArt({ last4 = "4242", label = "Forex Travel Card" }: { last4?: string; label?: string }) {
   return (
-    <figure aria-label="Card illustration" className="relative mx-auto w-full max-w-[440px] aspect-[1.586] rounded-[22px] overflow-hidden text-white shadow-[0_40px_70px_-30px_rgb(11_31_51/0.6)] bg-[linear-gradient(135deg,#0b1f33_0%,#0a3d66_55%,#0a6fb8_100%)]">
-      <GuillocheWaves className="absolute inset-0 size-full text-white/[0.09]" lines={18} amp={28} />
-      <GuillocheRosette className="absolute -right-16 -bottom-20 w-[300px] text-white/[0.16]" />
+    <figure aria-label="Card illustration" className="relative mx-auto w-full max-w-[440px] aspect-[1.586] rounded-[22px] overflow-hidden text-white shadow-[0_40px_70px_-30px_rgb(20_20_20/0.6)] bg-[linear-gradient(135deg,#140a33_0%,#3b16b8_55%,#8f6bff_100%)]">
+      <Aura className="absolute inset-0 size-full" />
+      <Orbit className="absolute -right-16 -bottom-20 w-[300px]" />
       <div className="relative h-full p-6 flex flex-col justify-between">
         <div className="flex items-start justify-between">
           <div className="flex items-center gap-2">
@@ -23,7 +23,7 @@ export function ForexCardArt({ last4 = "4242", label = "Forex Travel Card" }: { 
               <p className="text-sm font-semibold">YOUR NAME</p>
             </div>
             <div className="flex gap-1.5 text-[0.7rem] font-semibold">
-              {["USD", "EUR", "GBP"].map((c) => <span key={c} className="rounded-full bg-white/15 px-2 py-0.5">{c}</span>)}
+              {["USD", "EUR", "GBP"].map((c) => <span key={c} className="rounded-[10px] bg-white/15 px-2 py-0.5">{c}</span>)}
             </div>
           </div>
         </div>
