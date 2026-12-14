@@ -24,7 +24,7 @@ function Ticker() {
     ));
   return (
     <div className="bg-night text-[0.78rem] h-9 flex items-center overflow-hidden" aria-label="Indicative customer rates">
-      <div className="flex items-center gap-2 pl-4 pr-3 h-full bg-night relative z-10 text-[#b9a4ff] font-medium shrink-0">
+      <div className="flex items-center gap-2 pl-4 pr-3 h-full bg-night relative z-10 text-[#9dbcff] font-medium shrink-0">
         <LiveDot /> Live
       </div>
       <div className="relative flex-1 overflow-hidden [mask-image:linear-gradient(90deg,transparent,#000_4%,#000_96%,transparent)]">
@@ -54,7 +54,7 @@ export function Header() {
   return (
     <>
       <Ticker />
-      <div className="bg-cobalt-wash text-[#3d1d9c] text-[0.8rem] border-b border-[#e4d9ff]">
+      <div className="bg-cobalt-wash text-[#123a8f] text-[0.8rem] border-b border-[#d6e3ff]">
         <p className="wrap py-2 flex items-center justify-center gap-2 text-center">
           <Clock3 className="size-3.5 shrink-0 hidden sm:block" aria-hidden />
           <span>
@@ -83,7 +83,7 @@ export function Header() {
                   <ChevronDown className="size-3.5 opacity-60 transition-transform group-data-[state=open]:rotate-180" aria-hidden />
                 </NavigationMenu.Trigger>
                 <NavigationMenu.Content className="absolute left-1/2 -translate-x-1/2 top-full pt-3 w-[min(920px,92vw)]">
-                  <div className="panel !rounded-2xl shadow-[0_24px_60px_-24px_rgb(20_20_20/0.3)] p-2 grid grid-cols-[1.25fr_1fr_1.25fr] gap-1">
+                  <div className="panel !rounded-2xl shadow-[0_24px_60px_-24px_rgb(10_26_58/0.3)] p-2 grid grid-cols-[1.25fr_1fr_1.25fr] gap-1">
                     {solutions.map((g, gi) => {
                       const Icon = groupIcon[gi];
                       return (

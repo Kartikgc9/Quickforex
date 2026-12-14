@@ -65,7 +65,7 @@ export function Footer() {
           </div>
         </div>
         <div className="py-8 flex gap-3 items-start max-w-3xl">
-          <ShieldCheck className="size-5 text-[#b9a4ff] shrink-0 mt-0.5" aria-hidden />
+          <ShieldCheck className="size-5 text-[#9dbcff] shrink-0 mt-0.5" aria-hidden />
           <p className="text-sm"><span className="font-medium text-white">Transaction checks. </span>Each booking remains subject to its purpose, customer details, documents, eligibility and available processing route.</p>
         </div>
         <div className="pb-8 flex flex-col-reverse gap-5 lg:flex-row lg:items-center lg:justify-between text-sm">
@@ -78,7 +78,7 @@ export function Footer() {
         </div>
       </div>
       <div className="relative select-none" aria-hidden>
-        <p className="wrap font-display font-bold tracking-[-0.06em] leading-[0.8] text-[clamp(3rem,16vw,14.3rem)] whitespace-nowrap translate-y-[14%] bg-[linear-gradient(180deg,#8f6bff_0%,#6720ff_45%,#2a0f80_100%)] bg-clip-text text-transparent">
+        <p className="wrap font-display font-bold tracking-[-0.06em] leading-[0.8] text-[clamp(3rem,16vw,14.3rem)] whitespace-nowrap translate-y-[14%] bg-[linear-gradient(180deg,#5b8cff_0%,#1f5eff_45%,#0b2a7a_100%)] bg-clip-text text-transparent">
           Quick Forex
         </p>
         <div className="absolute inset-0 dotgrid opacity-60 [mask-image:linear-gradient(180deg,transparent,#000)]" />

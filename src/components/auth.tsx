@@ -59,7 +59,7 @@ export function AuthCard({ mode }: { mode: "login" | "signup" }) {
           )}
           <div className="my-6 flex items-center gap-4 text-sm text-muted"><span className="h-px flex-1 bg-rule" />or<span className="h-px flex-1 bg-rule" /></div>
           <button onClick={() => setMsg("Google sign-in is not connected in this build.")} className="btn btn-ghost w-full"><Google />Continue with Google</button>
-          {msg && <p role="status" className="mt-4 rounded-xl bg-marigold-wash p-3 text-sm text-[#5c3d06]">{msg}</p>}
+          {msg && <p role="status" className="mt-4 rounded-xl bg-marigold-wash p-3 text-sm text-[#123a8f]">{msg}</p>}
           <p className="mt-6 text-xs text-muted text-center">Encrypted session · 7-day sign-in · FEMA &amp; RBI compliant.</p>
           <p className="mt-1 text-xs text-muted text-center">By continuing you agree to our <Link href="/terms" className="underline">Terms</Link> &amp; <Link href="/privacy" className="underline">Privacy Policy</Link>.</p>
         </div>

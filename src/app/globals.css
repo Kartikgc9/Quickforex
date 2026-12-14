@@ -2,27 +2,26 @@
 @import "flag-icons/css/flag-icons.min.css";
 
 @theme {
-  /* Canvas + ink (warm neutral, after the 21st.dev reference) */
-  --color-paper: #fafaf9;
-  --color-paper-2: #f2f2ef;
+  /* Blue + white palette. Token names kept for continuity ("cobalt" = primary blue). */
+  --color-paper: #f7f9fd;
+  --color-paper-2: #edf2fa;
   --color-card: #ffffff;
-  --color-ink: #141414;
-  --color-ink-2: #232228;
-  --color-night: #09090b;
-  --color-body: #4b4b46;
-  --color-muted: #6b6b65;
-  --color-rule: #e3e3df;
-  --color-rule-2: #ecebe7;
-  /* Accent: token names kept for continuity; "cobalt" is now the violet accent */
-  --color-cobalt: #6720ff;
-  --color-cobalt-deep: #5228d9;
-  --color-cobalt-soft: #8f6bff;
-  --color-cobalt-wash: #f0eaff;
-  --color-marigold: #f5a524;
-  --color-marigold-wash: #fdf3e1;
-  --color-mint: #15803d;
-  --color-mint-wash: #e7f6ec;
-  --color-whatsapp: #1f9d55;
+  --color-ink: #0a1a3a;
+  --color-ink-2: #142b5c;
+  --color-night: #041233;
+  --color-body: #34466b;
+  --color-muted: #5b6b8c;
+  --color-rule: #d9e2f0;
+  --color-rule-2: #e6edf7;
+  --color-cobalt: #1f5eff;
+  --color-cobalt-deep: #1546c9;
+  --color-cobalt-soft: #5b8cff;
+  --color-cobalt-wash: #e8efff;
+  --color-marigold: #5b8cff;
+  --color-marigold-wash: #eaf1ff;
+  --color-mint: #1546c9;
+  --color-mint-wash: #e8efff;
+  --color-whatsapp: #1f5eff;
 
   --font-display: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
@@ -69,9 +68,9 @@
   .lede { font-size: clamp(1rem, 1.3vw, 1.075rem); line-height: 1.6; color: var(--color-muted); max-width: 58ch; }
   .kicker {
     display: block; width: fit-content; font-size: .95rem; font-weight: 500; letter-spacing: -0.005em;
-    background: linear-gradient(90deg, #5228d9 0%, #8f6bff 45%, #5228d9 90%); -webkit-background-clip: text; background-clip: text; color: transparent;
+    background: linear-gradient(90deg, #1546c9 0%, #5b8cff 45%, #1546c9 90%); -webkit-background-clip: text; background-clip: text; color: transparent;
   }
-  .on-ink .kicker { background-image: linear-gradient(90deg, #b9a4ff, #e6dcff 50%, #b9a4ff); }
+  .on-ink .kicker { background-image: linear-gradient(90deg, #9dbcff, #d6e3ff 50%, #9dbcff); }
 
   .btn {
     display: inline-flex; align-items: center; justify-content: center; gap: .5rem; height: 44px; padding-inline: 1.15rem;
@@ -81,16 +80,16 @@
   .btn:active { transform: translateY(1px); }
   .btn-sm { height: 38px; padding-inline: .9rem; font-size: .9rem; }
   .btn-primary {
-    background: linear-gradient(180deg, #7a3cff 0%, #6720ff 100%); color: white; border-color: #5a1ff0;
-    box-shadow: inset 0 1px 0 rgb(255 255 255 / .28), 0 1px 2px rgb(82 40 217 / .35), 0 4px 12px -4px rgb(103 32 255 / .45);
+    background: linear-gradient(180deg, #3a74ff 0%, #1f5eff 100%); color: white; border-color: #1650e6;
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / .28), 0 1px 2px rgb(21 70 201 / .35), 0 4px 12px -4px rgb(31 94 255 / .45);
   }
-  .btn-primary:hover { background: linear-gradient(180deg, #6f2fff 0%, #5a16f2 100%); }
+  .btn-primary:hover { background: linear-gradient(180deg, #2a68ff 0%, #1550e0 100%); }
   .btn-ink { background: var(--color-ink); color: white; box-shadow: inset 0 1px 0 rgb(255 255 255 / .12); }
   .btn-ink:hover { background: var(--color-ink-2); }
-  .btn-ghost { border-color: var(--color-rule); color: var(--color-ink); background: white; box-shadow: 0 1px 2px rgb(20 20 20 / .05); }
-  .btn-ghost:hover { border-color: #cfcfc8; background: #fdfdfc; }
+  .btn-ghost { border-color: var(--color-rule); color: var(--color-ink); background: white; box-shadow: 0 1px 2px rgb(10 26 58 / .05); }
+  .btn-ghost:hover { border-color: #c6d3e8; background: #fbfcff; }
   .btn-light { background: white; color: var(--color-ink); box-shadow: 0 1px 2px rgb(0 0 0 / .12); }
-  .btn-light:hover { background: #f6f3ff; }
+  .btn-light:hover { background: #eef4ff; }
   .btn-outline-light { border-color: rgb(255 255 255 / .35); color: white; background: rgb(255 255 255 / .12); backdrop-filter: blur(6px); }
   .btn-outline-light:hover { background: rgb(255 255 255 / .2); }
   .btn-wa { background: var(--color-whatsapp); color: white; }
@@ -101,11 +100,11 @@
   .chev-link { display: inline-flex; align-items: center; gap: .3rem; font-weight: 500; color: var(--color-ink); }
   .chev-link:hover { color: var(--color-cobalt); }
 
-  .panel { background: var(--color-card); border: 1px solid #e5e5df; border-radius: var(--radius-panel); box-shadow: 0 1px 2px rgb(20 20 20 / .04); }
+  .panel { background: var(--color-card); border: 1px solid #dfe7f3; border-radius: var(--radius-panel); box-shadow: 0 1px 2px rgb(10 26 58 / .04); }
   .field { width: 100%; height: 46px; border-radius: var(--radius-ctl); border: 1px solid var(--color-rule); background: white; padding-inline: .9rem; color: var(--color-ink); transition: border-color .15s, box-shadow .15s; }
-  .field:focus { outline: none; border-color: var(--color-cobalt); box-shadow: 0 0 0 3px rgb(103 32 255 / .14); }
+  .field:focus { outline: none; border-color: var(--color-cobalt); box-shadow: 0 0 0 3px rgb(31 94 255 / .14); }
   textarea.field { height: auto; min-height: 120px; padding-block: .75rem; resize: vertical; }
-  select.field { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='M1 1.5l5 5 5-5' stroke='%236b6b65' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 2.25rem; }
+  select.field { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='M1 1.5l5 5 5-5' stroke='%235b6b8c' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 2.25rem; }
   .label { display: block; font-size: .85rem; font-weight: 500; color: var(--color-ink); margin-bottom: .4rem; }
   .hint { font-size: .8rem; color: var(--color-muted); margin-top: .35rem; }
 
@@ -113,18 +112,25 @@
   .section-sm { padding-block: clamp(3rem, 5vw, 4.5rem); }
 
   /* Dark violet stage — the one immersive surface the reference uses */
+  .hero-blue {
+    background-color: var(--color-night);
+    background-image:
+      radial-gradient(55% 60% at 72% 30%, rgb(31 94 255 / .45), transparent 70%),
+      radial-gradient(60% 50% at 50% 110%, rgb(31 94 255 / .5), transparent 70%),
+      linear-gradient(180deg, #041233 0%, #072058 100%);
+  }
   .stage {
     background-color: var(--color-night);
     background-image:
-      radial-gradient(60% 70% at 50% 108%, rgb(103 32 255 / .75), transparent 70%),
-      radial-gradient(40% 50% at 85% -10%, rgb(143 107 255 / .35), transparent 70%),
-      radial-gradient(35% 45% at 5% 10%, rgb(82 40 217 / .25), transparent 70%);
+      radial-gradient(60% 70% at 50% 108%, rgb(31 94 255 / .75), transparent 70%),
+      radial-gradient(40% 50% at 85% -10%, rgb(91 140 255 / .35), transparent 70%),
+      radial-gradient(35% 45% at 5% 10%, rgb(21 70 201 / .25), transparent 70%);
   }
   .dotgrid { background-image: radial-gradient(rgb(255 255 255 / .16) 1px, transparent 1px); background-size: 14px 14px; }
-  .dotgrid-ink { background-image: radial-gradient(rgb(20 20 20 / .09) 1px, transparent 1px); background-size: 14px 14px; }
+  .dotgrid-ink { background-image: radial-gradient(rgb(10 26 58 / .09) 1px, transparent 1px); background-size: 14px 14px; }
   .violet-band {
-    background-color: #5d2fe6;
-    background-image: linear-gradient(180deg, #5a35d8 0%, #7456fc 100%);
+    background-color: #1b56e8;
+    background-image: linear-gradient(180deg, #1a4fd6 0%, #3b78ff 100%);
   }
 
   .ticket-edge { --r: 10px; -webkit-mask: radial-gradient(circle var(--r) at 0 50%, #0000 98%, #000) left / 51% 100% no-repeat, radial-gradient(circle var(--r) at 100% 50%, #0000 98%, #000) right / 51% 100% no-repeat; mask: radial-gradient(circle var(--r) at 0 50%, #0000 98%, #000) left / 51% 100% no-repeat, radial-gradient(circle var(--r) at 100% 50%, #0000 98%, #000) right / 51% 100% no-repeat; }
@@ -148,6 +154,6 @@
 @layer components {
   .ink-card {
     background-color: var(--color-night);
-    background-image: radial-gradient(90% 70% at 100% 110%, rgb(103 32 255 / .45), transparent 65%), radial-gradient(60% 50% at 0% 0%, rgb(143 107 255 / .14), transparent 70%);
+    background-image: radial-gradient(90% 70% at 100% 110%, rgb(31 94 255 / .45), transparent 65%), radial-gradient(60% 50% at 0% 0%, rgb(91 140 255 / .14), transparent 70%);
   }
 }

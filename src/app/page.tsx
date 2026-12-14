@@ -2,9 +2,10 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import {
   GraduationCap, HeartHandshake, Plane, CreditCard, Banknote, ArrowLeftRight, ShieldCheck, Receipt, FileText, Headset,
-  Send, Umbrella, ArrowUpRight, Zap, Eye, Users, MapPin, MessageCircle, Sparkle, Check, ChevronRight, Briefcase, Handshake,
+  Send, Umbrella, ArrowUpRight, Zap, Eye, Users, MapPin, MessageCircle, Check, ChevronRight, Briefcase, Handshake,
 } from "lucide-react";
 import { Aura, RateLine } from "@/components/decor";
+import { HeroGlobe } from "@/components/hero-globe-lazy";
 import { HeroQuote, InstantQuote } from "@/components/quote-tools";
 import { Journeys } from "@/components/journeys";
 import { ForexCardArt } from "@/components/forex-card-art";
@@ -68,47 +69,37 @@ export default function Home() {
   return (
     <>
       {/* ───────────── Hero ───────────── */}
-      <section className="relative overflow-hidden">
-        <div className="pointer-events-none absolute inset-x-0 top-0 h-80 dotgrid-ink [mask-image:linear-gradient(180deg,#000,transparent)]" aria-hidden />
-        <div className="wrap relative pt-12 pb-14 md:pt-20 md:pb-20">
-          <p className="inline-flex max-w-full items-center gap-2.5 rounded-[10px] border border-[#ddd0ff] bg-white/80 py-1 pl-1 pr-3 text-[0.85rem] shadow-[0_1px_2px_rgb(20_20_20/0.04)]">
-            <span className="inline-flex items-center gap-1.5 rounded-[7px] bg-cobalt-wash px-2 py-0.5 text-xs font-medium text-cobalt"><LiveDot />Live</span>
-            <span className="text-cobalt-deep leading-snug">Foreign Exchange · Clear Quotes · Guided Support</span>
+      <section className="hero-blue on-ink relative isolate overflow-hidden text-white/75">
+        <HeroGlobe className="pointer-events-none absolute -z-10 inset-x-0 top-0 h-[560px] opacity-75 sm:h-[640px] lg:opacity-100 lg:left-[36%] lg:-right-[10%] lg:h-[780px]" />
+        <div className="pointer-events-none absolute -z-10 inset-0 hidden lg:block bg-[linear-gradient(90deg,#041233_0%,rgb(4_18_51/0.85)_34%,transparent_62%)]" aria-hidden />
+        <div className="pointer-events-none absolute -z-10 inset-x-0 top-0 h-[560px] lg:hidden bg-[linear-gradient(180deg,rgb(4_18_51/0.35),rgb(4_18_51/0.55)_45%,#041233_96%)]" aria-hidden />
+
+        <div className="wrap relative pt-14 pb-12 md:pt-20 lg:min-h-[600px] lg:pt-24 lg:pb-16">
+          <p className="inline-flex max-w-full items-center gap-2.5 rounded-[12px] border border-white/20 bg-white/10 py-1 pl-1 pr-3 text-[0.85rem] text-white/90 backdrop-blur-md shadow-[inset_0_1px_0_rgb(255_255_255/0.2)]">
+            <span className="inline-flex items-center gap-1.5 rounded-[8px] bg-white px-2 py-0.5 text-xs font-medium text-cobalt"><LiveDot />Live</span>
+            <span className="leading-snug">Foreign Exchange · Clear Quotes · Guided Support</span>
           </p>
-          <div className="mt-8 grid gap-8 lg:grid-cols-[1.3fr_1fr] lg:gap-16 lg:items-end">
-            <h1 className="t-display max-w-[15ch]">Forex, Travel Cards &amp; Global Remittances Made Simple</h1>
-            <div className="lg:pb-2">
-              <p className="lede">Request a customer quote for foreign exchange and outward remittance. Eligibility, availability, pricing and timing are confirmed before booking.</p>
-              <div className="mt-7 flex flex-wrap gap-3">
-                <Link href="/start" className="btn btn-primary">Send Money Abroad</Link>
-                <Link href="#rates" className="btn btn-ghost">Check Rates</Link>
-              </div>
-            </div>
+          <h1 className="t-display mt-8 max-w-[14ch] text-white">Forex, Travel Cards &amp; Global Remittances Made Simple</h1>
+          <p className="lede mt-6 !text-white/70 max-w-[48ch]">Request a customer quote for foreign exchange and outward remittance. Eligibility, availability, pricing and timing are confirmed before booking.</p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link href="/start" className="btn btn-light">Send Money Abroad</Link>
+            <Link href="#rates" className="btn btn-outline-light">Check Rates</Link>
           </div>
         </div>
-      </section>
 
-      <section className="on-ink stage relative overflow-hidden text-white/75">
-        <Aura className="absolute inset-0 size-full" tone="plain" />
-        <div className="relative mx-auto w-fit">
-          <span className="absolute right-full top-0 size-6 bg-[radial-gradient(circle_at_0_100%,transparent_23.5px,var(--color-paper)_24px)]" aria-hidden />
-          <span className="absolute left-full top-0 size-6 bg-[radial-gradient(circle_at_100%_100%,transparent_23.5px,var(--color-paper)_24px)]" aria-hidden />
-          <p className="flex items-center gap-2 rounded-b-[24px] bg-paper px-7 pb-3 pt-2 text-sm text-ink">
-            <Sparkle className="size-4 text-cobalt" aria-hidden /> Live Rates
-          </p>
-        </div>
-        <div className="wrap relative pt-12 pb-16 md:pt-16 md:pb-24">
-          <div className="rounded-[24px] border border-white/15 bg-white/[0.04] p-2 shadow-[0_40px_120px_-40px_rgb(103_32_255/0.6)] backdrop-blur-sm">
+        <div className="wrap relative pb-16 md:pb-24">
+          <p className="mb-4 flex items-center gap-2 text-sm font-medium text-white/80"><LiveDot /> Live Rates</p>
+          <div className="rounded-[24px] border border-white/15 bg-white/[0.06] p-2 shadow-[0_40px_120px_-40px_rgb(31_94_255/0.7)] backdrop-blur-xl">
             <div className="grid gap-2 lg:grid-cols-[1fr_460px]">
-              <div className="rounded-[18px] bg-white/[0.04] ring-1 ring-inset ring-white/10 p-5 md:p-7 flex flex-col">
+              <div className="rounded-[18px] bg-white/[0.05] ring-1 ring-inset ring-white/10 p-5 md:p-7 flex flex-col">
                 <ul className="grid sm:grid-cols-2 sm:auto-rows-fr gap-2 h-full">
                   {heroLinks.map(({ icon: Icon, t, d, h }) => (
                     <li key={t}>
-                      <Link href={h} className="group flex items-center gap-3 h-full rounded-[14px] bg-white/[0.04] ring-1 ring-inset ring-white/10 hover:bg-white/[0.09] hover:ring-white/25 px-4 py-4 transition">
-                        <span className="grid place-items-center size-9 shrink-0 rounded-[10px] bg-[linear-gradient(180deg,#8f6bff,#6720ff)] text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.3)]"><Icon className="size-[18px]" aria-hidden /></span>
+                      <Link href={h} className="group flex items-center gap-3 h-full rounded-[14px] bg-white/[0.05] ring-1 ring-inset ring-white/10 hover:bg-white/[0.1] hover:ring-white/25 px-4 py-4 transition">
+                        <span className="grid place-items-center size-9 shrink-0 rounded-[10px] bg-[linear-gradient(180deg,#5b8cff,#1f5eff)] text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.35)]"><Icon className="size-[18px]" aria-hidden /></span>
                         <span className="min-w-0">
                           <span className="flex items-center gap-1 font-medium text-white text-[0.95rem]">{t}<ArrowUpRight className="size-3.5 opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition" aria-hidden /></span>
-                          <span className="block text-[0.8rem] text-white/55 leading-snug mt-0.5">{d}</span>
+                          <span className="block text-[0.8rem] text-white/60 leading-snug mt-0.5">{d}</span>
                         </span>
                       </Link>
                     </li>
@@ -147,9 +138,9 @@ export default function Home() {
               const Icon = personaIcon[i];
               return (
                 <article key={p.k} className="panel group relative flex flex-col overflow-hidden">
-                  <div className="relative grid h-40 place-items-center border-b border-rule-2 bg-[linear-gradient(180deg,#fff,#faf8ff)]">
+                  <div className="relative grid h-40 place-items-center border-b border-rule-2 bg-[linear-gradient(180deg,#fff,#f6f9ff)]">
                     <div className="absolute inset-0 dotgrid-ink [mask-image:radial-gradient(60%_70%_at_50%_50%,#000,transparent)]" aria-hidden />
-                    <span className="relative grid place-items-center size-[72px] rounded-[20px] bg-[linear-gradient(180deg,#8f6bff,#6720ff)] text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.35),0_18px_30px_-12px_rgb(103_32_255/0.6)] rotate-[-6deg] transition-transform group-hover:rotate-0" aria-hidden>
+                    <span className="relative grid place-items-center size-[72px] rounded-[20px] bg-[linear-gradient(180deg,#5b8cff,#1f5eff)] text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.35),0_18px_30px_-12px_rgb(31_94_255/0.6)] rotate-[-6deg] transition-transform group-hover:rotate-0" aria-hidden>
                       <Icon className="size-8" strokeWidth={1.6} />
                     </span>
                     <Link href={p.alt[1]} aria-label={p.alt[0]} className="absolute right-3 top-3 grid place-items-center size-8 rounded-[8px] bg-white ring-1 ring-rule text-cobalt hover:ring-cobalt transition"><ArrowUpRight className="size-4" aria-hidden /></Link>
@@ -184,7 +175,7 @@ export default function Home() {
           <ul className="panel overflow-hidden divide-y divide-rule-2">
             {services.map(({ icon: Icon, t, d, h }) => (
               <li key={t}>
-                <Link href={h} className="group grid grid-cols-[auto_1fr_auto] gap-5 items-start px-5 py-6 md:px-7 hover:bg-[#fcfbff] transition-colors">
+                <Link href={h} className="group grid grid-cols-[auto_1fr_auto] gap-5 items-start px-5 py-6 md:px-7 hover:bg-[#f8faff] transition-colors">
                   <IconTile><Icon className="size-5" /></IconTile>
                   <span>
                     <span className="block font-display text-xl font-semibold tracking-tight text-ink group-hover:text-cobalt transition-colors">{t}</span>
@@ -219,7 +210,7 @@ export default function Home() {
           <dl className="mt-16 grid sm:grid-cols-2 lg:grid-cols-4">
             {why.map(({ icon: Icon, t, d }) => (
               <div key={t} className="flex flex-col items-center text-center px-6 py-8 border-dashed border-white/15 sm:[&:nth-child(even)]:border-l lg:[&:not(:first-child)]:border-l [&:not(:first-child)]:border-t sm:[&:nth-child(2)]:border-t-0 lg:[&:not(:first-child)]:border-t-0">
-                <span className="relative grid place-items-center size-20 rounded-full bg-[radial-gradient(circle_at_50%_30%,#9b7bff,#6720ff_55%,#3a14a8)] shadow-[0_0_50px_-6px_rgb(103_32_255/0.8),inset_0_1px_0_rgb(255_255_255/0.4)]" aria-hidden>
+                <span className="relative grid place-items-center size-20 rounded-full bg-[radial-gradient(circle_at_50%_30%,#6e9bff,#1f5eff_55%,#0f3a9e)] shadow-[0_0_50px_-6px_rgb(31_94_255/0.8),inset_0_1px_0_rgb(255_255_255/0.4)]" aria-hidden>
                   <span className="absolute -inset-3 rounded-full dotgrid opacity-50 [mask-image:radial-gradient(circle,#000_55%,transparent_72%)]" />
                   <Icon className="relative size-8 text-white" strokeWidth={1.6} />
                 </span>
@@ -251,10 +242,10 @@ export default function Home() {
         <div className="wrap">
           <SectionHead kicker="Send Money Abroad" title="From quote to credit · in five steps" lede="Designed for students, families and businesses who want an itemised, TCS-aware customer quote and guided documentation." />
           <ol className="panel p-6 md:p-8 grid gap-8 md:grid-cols-5 md:gap-6 relative">
-            <span className="hidden md:block absolute top-[52px] left-12 right-12 h-px border-t border-dashed border-[#cdbfff]" aria-hidden />
+            <span className="hidden md:block absolute top-[52px] left-12 right-12 h-px border-t border-dashed border-[#bcd0ff]" aria-hidden />
             {steps.map((s, i) => (
               <li key={s.t} className="relative flex md:block gap-5">
-                <span className="relative z-10 grid place-items-center size-10 shrink-0 rounded-[12px] bg-[linear-gradient(180deg,#8f6bff,#6720ff)] text-white font-display font-semibold tnum ring-8 ring-white shadow-[inset_0_1px_0_rgb(255_255_255/0.3)]">{String(i + 1).padStart(2, "0")}</span>
+                <span className="relative z-10 grid place-items-center size-10 shrink-0 rounded-[12px] bg-[linear-gradient(180deg,#5b8cff,#1f5eff)] text-white font-display font-semibold tnum ring-8 ring-white shadow-[inset_0_1px_0_rgb(255_255_255/0.3)]">{String(i + 1).padStart(2, "0")}</span>
                 <div className="md:mt-6">
                   <h3 className="t-3">{s.t}</h3>
                   <p className="mt-2 text-[0.92rem] leading-relaxed text-muted">{s.d}</p>
@@ -290,7 +281,7 @@ export default function Home() {
             </div>
             <p className="mt-5 text-sm text-muted">Final terms come from the confirmed customer quote and applicable policy.</p>
           </div>
-          <div className="relative rounded-[24px] bg-[linear-gradient(180deg,#f3eeff,#fafaf9)] p-3 ring-1 ring-[#e6dcff]">
+          <div className="relative rounded-[24px] bg-[linear-gradient(180deg,#eef3ff,#f7f9fd)] p-3 ring-1 ring-[#d6e3ff]">
             <div className="rounded-[18px] bg-white p-6 ring-1 ring-rule-2">
               <div className="flex items-center gap-3 pb-5 border-b border-dashed border-rule">
                 <IconTile className="!bg-cobalt !text-white"><Receipt className="size-5" /></IconTile>

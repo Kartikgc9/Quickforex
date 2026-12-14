@@ -88,7 +88,7 @@ export function EnquiryForm({
           <span>{consent}</span>
         </label>
       )}
-      {state === "error" && <p className="sm:col-span-2 text-sm text-red-700" role="alert">{err}. Check the required fields and try again, or call us.</p>}
+      {state === "error" && <p className="sm:col-span-2 text-sm text-cobalt-deep font-medium" role="alert">{err}. Check the required fields and try again, or call us.</p>}
       <div className="sm:col-span-2">
         <button type="submit" disabled={state === "sending"} className="btn btn-primary w-full sm:w-auto disabled:opacity-70">
           {state === "sending" && <Loader2 className="size-4 animate-spin" aria-hidden />}

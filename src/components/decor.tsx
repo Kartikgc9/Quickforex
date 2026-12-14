@@ -10,8 +10,8 @@ export function Aura({ className, tone = "violet" }: { className?: string; tone?
       <div className="absolute inset-0 dotgrid [mask-image:radial-gradient(70%_80%_at_50%_0%,#000,transparent_75%)]" />
       {tone === "violet" && (
         <>
-          <div className="absolute -top-1/3 right-[-10%] h-[85%] w-[60%] rounded-full bg-[#8f6bff]/30 blur-[110px]" />
-          <div className="absolute -bottom-1/2 left-1/2 h-[90%] w-[80%] -translate-x-1/2 rounded-full bg-[#6720ff]/35 blur-[120px]" />
+          <div className="absolute -top-1/3 right-[-10%] h-[85%] w-[60%] rounded-full bg-[#5b8cff]/30 blur-[110px]" />
+          <div className="absolute -bottom-1/2 left-1/2 h-[90%] w-[80%] -translate-x-1/2 rounded-full bg-[#1f5eff]/35 blur-[120px]" />
         </>
       )}
     </div>
@@ -26,13 +26,13 @@ export function Orbit({ className }: { className?: string; lines?: number }) {
       <defs>
         <linearGradient id="orbit-g" x1="0" y1="0" x2="1" y2="1">
           <stop offset="0" stopColor="#ffffff" stopOpacity=".9" />
-          <stop offset=".35" stopColor="#8f6bff" stopOpacity=".8" />
-          <stop offset=".7" stopColor="#6720ff" stopOpacity=".5" />
-          <stop offset="1" stopColor="#d36bff" stopOpacity=".25" />
+          <stop offset=".35" stopColor="#5b8cff" stopOpacity=".8" />
+          <stop offset=".7" stopColor="#1f5eff" stopOpacity=".5" />
+          <stop offset="1" stopColor="#9fc2ff" stopOpacity=".25" />
         </linearGradient>
         <radialGradient id="orbit-fill" cx=".5" cy=".5" r=".5">
-          <stop offset=".55" stopColor="#6720ff" stopOpacity="0" />
-          <stop offset="1" stopColor="#6720ff" stopOpacity=".28" />
+          <stop offset=".55" stopColor="#1f5eff" stopOpacity="0" />
+          <stop offset="1" stopColor="#1f5eff" stopOpacity=".28" />
         </radialGradient>
       </defs>
       <circle cx="300" cy="300" r="290" fill="url(#orbit-fill)" />
@@ -40,7 +40,7 @@ export function Orbit({ className }: { className?: string; lines?: number }) {
         <circle key={i} cx="300" cy="300" r={290 - i * 34} stroke="url(#orbit-g)" strokeWidth={i === 0 ? 1.6 : 1} strokeOpacity={1 - i * 0.14} strokeDasharray={i % 2 ? "2 7" : undefined} />
       ))}
       <circle cx="300" cy="10" r="4" fill="#fff" />
-      <circle cx="505" cy="95" r="3" fill="#b9a4ff" />
+      <circle cx="505" cy="95" r="3" fill="#9dbcff" />
     </svg>
   );
 }

@@ -13,7 +13,7 @@ export function CtaBand({ title, text, primary, secondary, tone = "ink" }: { tit
       <div className="wrap">
         <div className={`on-ink relative overflow-hidden rounded-[20px] ${tone === "ink" ? "violet-band" : "bg-night"} px-6 py-14 md:px-14 md:py-16 text-center`}>
           <RateLine className="absolute inset-x-0 bottom-0 h-[70%] w-full" />
-          {tone === "cobalt" && <div className="pointer-events-none absolute -bottom-1/2 left-1/2 h-full w-[80%] -translate-x-1/2 rounded-full bg-[#6720ff]/40 blur-[100px]" aria-hidden />}
+          {tone === "cobalt" && <div className="pointer-events-none absolute -bottom-1/2 left-1/2 h-full w-[80%] -translate-x-1/2 rounded-full bg-[#1f5eff]/40 blur-[100px]" aria-hidden />}
           <div className="relative mx-auto max-w-2xl">
             <h2 className="t-2 text-white">{title}</h2>
             {text && <p className="mt-4 text-white/80 leading-relaxed">{text}</p>}

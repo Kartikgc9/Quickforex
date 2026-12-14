@@ -38,7 +38,7 @@ export default function CurrencyNotes() {
         <div className="wrap">
           <SectionHead kicker="Live Notes Rates" title="Pick your currency" lede="Rates may refresh before confirmation. A server-confirmed hold displays its own expiry while you complete the order." />
           <NotesGrid />
-          <p className="mt-6 flex items-start gap-3 rounded-2xl bg-marigold-wash p-4 text-sm text-[#5c3d06]">
+          <p className="mt-6 flex items-start gap-3 rounded-2xl bg-marigold-wash p-4 text-sm text-[#123a8f]">
             <Info className="size-5 shrink-0" aria-hidden />
             <span><strong>RBI limit on currency notes:</strong> USD 3,000 equivalent per trip. For the remainder, ask about <Link href="/forex-card" className="underline">available forex-card options</Link> or a <Link href="/send-money" className="underline">wire transfer</Link>.</span>
           </p>

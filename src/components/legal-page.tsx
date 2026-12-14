@@ -52,7 +52,7 @@ export function LegalPage({ k }: { k: LegalKey }) {
               </section>
             ))}
             {d.disclosure && (
-              <aside className="mt-12 rounded-2xl bg-marigold-wash p-6 text-[#5c3d06]">
+              <aside className="mt-12 rounded-2xl bg-marigold-wash p-6 text-[#123a8f]">
                 <p className="!my-0 font-semibold">Important Disclosure</p>
                 <p className="!mb-0 !mt-2">{d.disclosure}</p>
               </aside>

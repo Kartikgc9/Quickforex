@@ -46,7 +46,7 @@ export function HeroQuote() {
 
   return (
     <div className="relative">
-      <div className="relative rounded-[24px] bg-white shadow-[0_40px_80px_-30px_rgb(20_20_20/0.45)] ring-1 ring-black/5">
+      <div className="relative rounded-[24px] bg-white shadow-[0_40px_80px_-30px_rgb(10_26_58/0.45)] ring-1 ring-black/5">
         <div className="flex items-center justify-between px-6 pt-5 pb-4">
           <p className="flex items-center gap-2 text-sm font-semibold text-ink"><LiveDot /> Indicative customer rate · refreshed live</p>
           <p className="text-xs text-muted tnum">Updated {updated}</p>
@@ -250,7 +250,7 @@ export function QuoteBuilder({ variant = "quote" }: { variant?: "quote" | "start
       </div>
 
       <aside className="lg:sticky lg:top-28 rounded-[20px] ink-card text-white/75 p-6 md:p-8">
-        <p className="text-sm font-semibold text-[#b9a4ff] tnum">02 · Quote summary</p>
+        <p className="text-sm font-semibold text-[#9dbcff] tnum">02 · Quote summary</p>
         <h2 className="t-3 mt-1 text-white">Your estimated cost</h2>
         <p className="mt-1 text-sm text-white/55">Rate, fees and taxes shown together.</p>
         <dl className="mt-6 divide-y divide-white/10 text-sm">

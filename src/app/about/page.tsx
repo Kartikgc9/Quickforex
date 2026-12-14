@@ -102,7 +102,7 @@ export default function About() {
           <div className="mt-10 grid gap-5 md:grid-cols-2">
             {[["Satish Sharma", "Chairman", "Provides board leadership and long-term direction for Quick Forex Limited."], ["Yash Sharma", "Managing Director", "Leads company direction, service delivery and the next phase of Quick Forex."]].map(([n, r, d]) => (
               <article key={n} className="panel p-7 flex gap-5">
-                <span className="grid place-items-center size-16 shrink-0 rounded-2xl bg-[linear-gradient(180deg,#8f6bff,#6720ff)] text-white font-display text-xl font-semibold">{initials(n)}</span>
+                <span className="grid place-items-center size-16 shrink-0 rounded-2xl bg-[linear-gradient(180deg,#5b8cff,#1f5eff)] text-white font-display text-xl font-semibold">{initials(n)}</span>
                 <div><h3 className="t-3 text-[1.35rem]">{n}</h3><p className="text-sm font-semibold text-cobalt mt-0.5">{r}</p><p className="mt-3 leading-relaxed">{d}</p></div>
               </article>
             ))}

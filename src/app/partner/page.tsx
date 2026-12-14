@@ -73,7 +73,7 @@ export default function Partner() {
             { icon: <Workflow className="size-5" />, t: "Structured Partner Onboarding", d: "Application, document review, due diligence and approval remain distinct stages; your timeline is confirmed after review." },
             { icon: <GraduationCap className="size-5" />, t: "Onboarding Coordination", d: "Training, collateral, operations and support requirements are confirmed in the onboarding plan." },
           ]} />
-          <div className="mt-14 flex gap-3 rounded-2xl bg-marigold-wash p-5 text-sm text-[#5c3d06] max-w-4xl">
+          <div className="mt-14 flex gap-3 rounded-2xl bg-marigold-wash p-5 text-sm text-[#123a8f] max-w-4xl">
             <Info className="size-5 shrink-0" aria-hidden />
             <p><strong>Compliance Note:</strong> Business Associate / Forex Correspondent onboarding is subject to internal due diligence, compliance verification, and applicable RBI/FEMA guidelines.<span className="block mt-1 opacity-80">Quick Forex Limited · application does not confirm approval, service scope or commercial terms</span></p>
           </div>

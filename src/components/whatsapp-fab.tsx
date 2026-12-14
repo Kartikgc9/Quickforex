@@ -6,7 +6,7 @@ export function WhatsAppFab() {
       href={wa("Hi Quick Forex! I'd like to know more about today's forex rates and how I can place an order.")}
       target="_blank"
       rel="noopener noreferrer"
-      className="group fixed left-4 bottom-4 z-40 flex items-center gap-2 rounded-full bg-whatsapp text-white h-12 pl-3 pr-3 sm:pr-4 shadow-[0_10px_30px_-8px_rgb(31_157_85/0.6)] hover:brightness-95 transition"
+      className="group fixed left-4 bottom-4 z-40 flex items-center gap-2 rounded-full bg-whatsapp text-white h-12 pl-3 pr-3 sm:pr-4 shadow-[0_10px_30px_-8px_rgb(31_94_255/0.6)] hover:brightness-95 transition"
       aria-label="Chat with Quick Forex on WhatsApp"
     >
       <svg viewBox="0 0 24 24" className="size-6" fill="currentColor" aria-hidden>

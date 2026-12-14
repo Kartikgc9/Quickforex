@@ -47,7 +47,7 @@ export default function ForexCard() {
             <Link href="/contact?topic=forex-card-options" className="btn btn-primary">Request approved options</Link>
             <Link href="/contact" className="btn btn-ghost">Talk to a Card Expert</Link>
           </div>
-          <p className="mt-8 flex gap-3 max-w-3xl rounded-2xl bg-marigold-wash p-4 text-sm text-[#5c3d06]"><Info className="size-5 shrink-0" aria-hidden />The approved issuer schedule is not yet published on this site. We will confirm the issuer, supported currencies, issuance/reload/ATM charges, load limits and applicable terms before any registration or application.</p>
+          <p className="mt-8 flex gap-3 max-w-3xl rounded-2xl bg-marigold-wash p-4 text-sm text-[#123a8f]"><Info className="size-5 shrink-0" aria-hidden />The approved issuer schedule is not yet published on this site. We will confirm the issuer, supported currencies, issuance/reload/ATM charges, load limits and applicable terms before any registration or application.</p>
         </div>
       </section>
       <section className="section-sm bg-white border-y border-rule-2">
