@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { headers } from "next/headers";
 import { Manrope, Inter } from "next/font/google";
 import "./globals.css";
 import { getRates } from "@/lib/rates";
@@ -39,11 +40,14 @@ const jsonLd = {
 };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
+  // Reading the request headers renders each page per request, so every response gets a
+  // fresh CSP nonce (see src/middleware.ts).
+  const nonce = (await headers()).get("x-nonce") ?? undefined;
   const rates = await getRates();
   return (
     <html lang="en" className={`${display.variable} ${sans.variable}`}>
       <body className="min-h-dvh flex flex-col">
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <script type="application/ld+json" nonce={nonce} dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] btn btn-ink btn-sm">Skip to content</a>
         <RatesProvider value={rates}>
           <Header />
