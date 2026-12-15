@@ -68,3 +68,37 @@ export function RateLine({ className }: { className?: string }) {
     </svg>
   );
 }
+
+/**
+ * Faded flow lines for light heroes: a family of long curves that converge toward the
+ * right, like routes gathering into one rail, over a hairline grid. Pure SVG, static.
+ */
+export function FlowLines({ className }: { className?: string }) {
+  const W = 1440, H = 820, N = 22;
+  const paths = Array.from({ length: N }, (_, i) => {
+    const t = i / (N - 1); // 0..1
+    const y0 = -60 + t * (H + 120);           // spread on the left
+    const y1 = 250 + (t - 0.5) * 140;         // gathered on the right
+    const c1 = y0 + (t - 0.5) * 60;
+    const c2 = y1 - (t - 0.5) * 220;
+    return { d: `M -40 ${y0.toFixed(1)} C 420 ${c1.toFixed(1)}, 860 ${c2.toFixed(1)}, ${W + 40} ${y1.toFixed(1)}`, o: 0.35 + 0.65 * Math.sin(Math.PI * t) };
+  });
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMid slice" className={clsx("pointer-events-none", className)} aria-hidden fill="none">
+      <defs>
+        <linearGradient id="flow-g" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stopColor="#1f5eff" stopOpacity="0" />
+          <stop offset=".35" stopColor="#1f5eff" stopOpacity=".55" />
+          <stop offset="1" stopColor="#5b8cff" stopOpacity=".2" />
+        </linearGradient>
+        <pattern id="flow-grid" width="80" height="80" patternUnits="userSpaceOnUse">
+          <path d="M 80 0 L 0 0 0 80" stroke="#1f5eff" strokeOpacity=".07" strokeWidth="1" />
+        </pattern>
+      </defs>
+      <rect width={W} height={H} fill="url(#flow-grid)" />
+      {paths.map((p, i) => (
+        <path key={i} d={p.d} stroke="url(#flow-g)" strokeWidth={i % 5 === 2 ? 1.4 : 0.9} strokeOpacity={p.o * 0.5} strokeDasharray={i % 4 === 1 ? "2 6" : undefined} />
+      ))}
+    </svg>
+  );
+}

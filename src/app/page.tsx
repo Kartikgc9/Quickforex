@@ -2,9 +2,10 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import {
   GraduationCap, HeartHandshake, Plane, CreditCard, Banknote, ArrowLeftRight, ShieldCheck, Receipt, FileText, Headset,
-  Send, Umbrella, ArrowUpRight, Zap, Eye, Users, MapPin, MessageCircle, Check, ChevronRight, Briefcase, Handshake, ArrowRight, Plus,
+  Send, Umbrella, ArrowUpRight, Zap, Eye, Users, MapPin, MessageCircle, Check, ChevronRight, ArrowRight, Plus,
 } from "lucide-react";
-import { Aura, RateLine } from "@/components/decor";
+import { Aura, RateLine, FlowLines } from "@/components/decor";
+import { PersonaArt } from "@/components/persona-art";
 import { HeroFlow } from "@/components/hero-flow-lazy";
 import { HeroQuote, InstantQuote } from "@/components/quote-tools";
 import { Journeys } from "@/components/journeys";
@@ -33,8 +34,6 @@ const personas = [
   { k: "For Businesses", t: "I’m a Business", d: "Vendor payouts · imports · MICE · institutional rates.", tags: ["Dedicated RM", "GST-compliant invoices", "Treasury desk access"], cta: ["Get Business Quote", "/for/business"], alt: ["Open Business Suite", "/business"] },
   { k: "For Partners", t: "I’m a Partner", d: "Travel agents · consultants · fintechs — earn recurring commissions.", tags: ["Tiered commission ladder", "Bulk CSV remittance", "API + sandbox"], cta: ["Become a Partner", "/partner"], alt: ["Partner Portal", "/partner/dashboard"] },
 ];
-
-const personaIcon = [GraduationCap, Plane, Briefcase, Handshake];
 
 const services = [
   { icon: Banknote, t: "Foreign Currency Notes", d: "Currency availability and branch pick-up or delivery options are confirmed with your quote.", h: "/buy-forex" },
@@ -94,7 +93,12 @@ export default function Home() {
   return (
     <>
       {/* ───────────── Hero: sticky headline, cards stack over it on scroll ───────────── */}
-      <section className="relative pt-12 pb-16 md:pt-16 md:pb-24" aria-labelledby="hero-title">
+      <section className="relative isolate pt-12 pb-16 md:pt-16 md:pb-24" aria-labelledby="hero-title">
+        <div className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[760px] overflow-hidden [mask-image:linear-gradient(180deg,#000_55%,transparent)]" aria-hidden>
+          <FlowLines className="absolute inset-0 size-full" />
+          <div className="absolute -top-40 right-[-8%] h-[520px] w-[620px] rounded-full bg-cobalt/10 blur-[110px]" />
+          <div className="absolute top-24 -left-40 h-[380px] w-[420px] rounded-full bg-cobalt-soft/10 blur-[100px]" />
+        </div>
         <div className="wrap flex flex-col gap-6 lg:gap-8">
           <header className="relative z-0 grid gap-8 lg:grid-cols-[1.25fr_1fr] lg:gap-12 pb-4">
             <h1 id="hero-title" className="font-display font-medium text-ink tracking-[-0.045em] leading-[0.98] text-[clamp(2.75rem,6.4vw,6rem)] max-w-[12ch]">
@@ -201,14 +205,12 @@ export default function Home() {
           <SectionHead kicker="India's Trusted Cross-Border Financial Partner" title="What are you looking for today?" lede="Tell us who you are and we'll take you to the fastest path — 3 clicks to transaction." />
           <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
             {personas.map((p, i) => {
-              const Icon = personaIcon[i];
               return (
                 <article key={p.k} className="panel group relative flex flex-col overflow-hidden">
-                  <div className="relative grid h-40 place-items-center border-b border-rule-2 bg-[linear-gradient(180deg,#fff,#f6f9ff)]">
+                  <div className="relative grid h-48 pt-10 place-items-center overflow-hidden border-b border-rule-2 bg-[linear-gradient(180deg,#f3f7ff,#e9f0ff)]">
                     <div className="absolute inset-0 dotgrid-ink [mask-image:radial-gradient(60%_70%_at_50%_50%,#000,transparent)]" aria-hidden />
-                    <span className="relative grid place-items-center size-[72px] rounded-[20px] bg-[linear-gradient(180deg,#5b8cff,#1f5eff)] text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.35),0_18px_30px_-12px_rgb(31_94_255/0.6)] rotate-[-6deg] transition-transform group-hover:rotate-0" aria-hidden>
-                      <Icon className="size-8" strokeWidth={1.6} />
-                    </span>
+                    <div className="absolute -bottom-16 left-1/2 h-32 w-3/4 -translate-x-1/2 rounded-full bg-cobalt/15 blur-2xl" aria-hidden />
+                    <PersonaArt index={i} />
                     <Link href={p.alt[1]} aria-label={p.alt[0]} className="absolute right-3 top-3 grid place-items-center size-8 rounded-[8px] bg-white ring-1 ring-rule text-cobalt hover:ring-cobalt transition"><ArrowUpRight className="size-4" aria-hidden /></Link>
                   </div>
                   <div className="flex flex-1 flex-col p-6">

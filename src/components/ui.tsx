@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ChevronRight, Check } from "lucide-react";
 import { clsx } from "clsx";
+import { FlowLines } from "./decor";
 
 export function Flag({ code, className }: { code: string; className?: string }) {
   return (
@@ -66,7 +67,10 @@ export function PageHero({
 }) {
   return (
     <section className="relative overflow-hidden border-b border-rule-2">
-      <div className="pointer-events-none absolute inset-x-0 top-0 h-64 dotgrid-ink [mask-image:linear-gradient(180deg,#000,transparent)]" aria-hidden />
+      <div className="pointer-events-none absolute inset-0 [mask-image:linear-gradient(180deg,#000_40%,transparent)]" aria-hidden>
+        <FlowLines className="absolute inset-0 size-full opacity-80" />
+        <div className="absolute -top-32 right-[-6%] h-[360px] w-[480px] rounded-full bg-cobalt/10 blur-[100px]" />
+      </div>
       <div className="wrap relative pt-10 pb-14 md:pt-14 md:pb-20">
         {crumbs && <Crumbs items={crumbs} />}
         {aside ? (

@@ -162,3 +162,34 @@
 @media (min-width: 1024px) and (min-height: 720px) {
   .stack-sticky { position: sticky; top: var(--stack-top, 96px); }
 }
+
+/* Translucent backdrop for plain light sections: soft blue glows and faint glass rings.
+   Painted beneath content (isolation + z-index:-1), clipped to the section box. */
+@layer components {
+  .section, .section-sm { position: relative; isolation: isolate; }
+  .section::before, .section-sm::before,
+  .section::after, .section-sm::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+  .section::before, .section-sm::before {
+    background:
+      radial-gradient(38% 46% at 100% 0%, rgb(31 94 255 / .07), transparent 70%),
+      radial-gradient(32% 40% at 0% 100%, rgb(91 140 255 / .08), transparent 70%);
+  }
+  .section::after, .section-sm::after {
+    -webkit-mask-image: linear-gradient(180deg, transparent, #000 18%, #000 82%, transparent);
+    mask-image: linear-gradient(180deg, transparent, #000 18%, #000 82%, transparent);
+    background:
+      radial-gradient(circle at calc(100% + 60px) -60px, transparent 0 219px, rgb(31 94 255 / .10) 220px 221px, transparent 222px 299px, rgb(31 94 255 / .07) 300px 301px, transparent 302px 379px, rgb(31 94 255 / .05) 380px 381px, transparent 382px),
+      radial-gradient(circle at -40px calc(100% + 40px), rgb(91 140 255 / .07) 0 170px, rgb(31 94 255 / .12) 171px 172px, transparent 173px);
+  }
+  /* Alternate sides so consecutive sections don't repeat the same corner */
+  main > section:nth-of-type(even).section::before, main > section:nth-of-type(even).section-sm::before {
+    background:
+      radial-gradient(38% 46% at 0% 0%, rgb(31 94 255 / .07), transparent 70%),
+      radial-gradient(32% 40% at 100% 100%, rgb(91 140 255 / .08), transparent 70%);
+  }
+  main > section:nth-of-type(even).section::after, main > section:nth-of-type(even).section-sm::after {
+    background:
+      radial-gradient(circle at -60px -60px, transparent 0 219px, rgb(31 94 255 / .10) 220px 221px, transparent 222px 299px, rgb(31 94 255 / .07) 300px 301px, transparent 302px 379px, rgb(31 94 255 / .05) 380px 381px, transparent 382px),
+      radial-gradient(circle at calc(100% + 40px) calc(100% + 40px), rgb(91 140 255 / .07) 0 170px, rgb(31 94 255 / .12) 171px 172px, transparent 173px);
+  }
+}
