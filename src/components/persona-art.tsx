@@ -1,7 +1,7 @@
 "use client";
-import Image from "next/image";
 import { Check, FileSpreadsheet } from "lucide-react";
 import { useRates } from "./rates-provider";
+import { ForexCardArt } from "./forex-card-art";
 import { Flag, LiveDot } from "./ui";
 import { CURRENCIES, buyRate, num, type Ccy } from "@/lib/rates";
 
@@ -50,29 +50,12 @@ function Student() {
   );
 }
 
-/** Traveller: a multicurrency card with a second card behind it. */
+/** Traveller: the travel card, with a second (white) card tucked behind it. */
 function Traveller() {
-  const card = "absolute inset-0 rounded-[12px] overflow-hidden text-white";
   return (
-    <div className="relative w-[200px] aspect-[1.586] transition-transform duration-500 group-hover:-translate-y-1">
-      <div className={`${card} translate-x-3 -translate-y-2 rotate-[4deg] bg-[linear-gradient(135deg,#9fb6dd,#e8efff)] ring-1 ring-rule`} />
-      <div className={`${card} bg-[linear-gradient(135deg,#061433_0%,#1846b8_55%,#5b8cff_100%)] shadow-[0_18px_34px_-14px_rgb(10_26_58/0.6)]`}>
-        <div className="absolute -right-10 -bottom-14 size-40 rounded-full ring-1 ring-white/15" />
-        <div className="absolute -right-4 -bottom-8 size-24 rounded-full ring-1 ring-white/15" />
-        <div className="relative flex h-full flex-col justify-between p-3">
-          <div className="flex items-center gap-1.5">
-            <span className="grid place-items-center size-5 rounded-full bg-white"><Image src="/brand/qf-logo-128.webp" alt="" width={16} height={16} /></span>
-            <span className="text-[0.6rem] font-semibold">Forex Travel Card</span>
-          </div>
-          <span className="h-5 w-7 rounded-[4px] bg-[linear-gradient(135deg,#eef4ff,#9fb6dd)]" />
-          <div className="flex items-end justify-between">
-            <span className="tnum text-[0.65rem] tracking-[0.16em]">•••• 4242</span>
-            <span className="flex gap-1 text-[0.5rem] font-semibold">
-              {["USD", "EUR", "GBP"].map((c) => <span key={c} className="rounded-[6px] bg-white/15 px-1 py-px">{c}</span>)}
-            </span>
-          </div>
-        </div>
-      </div>
+    <div className="relative w-[200px] transition-transform duration-500 group-hover:-translate-y-1">
+      <ForexCardArt tone="frost" decorative className="!absolute inset-0 translate-x-3 -translate-y-2.5 rotate-[5deg]" />
+      <ForexCardArt decorative className="relative" />
     </div>
   );
 }

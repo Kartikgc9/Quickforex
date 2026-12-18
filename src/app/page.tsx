@@ -293,7 +293,12 @@ export default function Home() {
       {/* ───────────── Forex card ───────────── */}
       <section className="section">
         <div className="wrap grid gap-14 lg:grid-cols-2 items-center">
-          <div className="order-2 lg:order-1"><ForexCardArt /></div>
+          <div className="order-2 lg:order-1 px-4 pt-6 sm:px-10">
+            <div className="relative mx-auto max-w-[440px]">
+              <ForexCardArt tone="frost" decorative className="!absolute inset-0 -translate-x-[6%] -translate-y-[9%] -rotate-[7deg]" />
+              <ForexCardArt className="relative" />
+            </div>
+          </div>
           <div className="order-1 lg:order-2">
             <SectionHead kicker="Forex Travel Card" title="Card options. Compare before you apply." lede="Explore forex-card options. Availability, supported currencies, features and charges depend on the selected issuer and card." className="!mb-8" />
             <Checks items={["Supported currencies depend on the selected card", "Review issuer card-blocking and support arrangements", "Spending alerts depend on issuer features", "Confirm reload availability, timings and charges", "Check cross-currency and ATM charges before applying", "Merchant and ATM acceptance depends on the card network"]} className="sm:columns-2 sm:gap-8 sm:[&>li]:break-inside-avoid sm:[&>li]:mb-3 sm:space-y-0" />
